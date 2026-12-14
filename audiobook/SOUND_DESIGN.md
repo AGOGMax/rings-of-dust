@@ -74,3 +74,11 @@ Multilingual v2 has no emotion tags. Per line: (1) punctuation/phrasing, (2) Edi
 - Page state: ElevenLabs telemetry floods the console (~3000 warnings), which makes screenshots/form tools time out; JS + coordinate clicks still work.
 - Marta character Voice Volume set to **80%** (owner: too loud).
 - Music: project Music panel has no "Saved" section; saved Marketplace tracks (8 at elevenlabs.io/app/music/saved) are reachable by typing the title in the panel's search box.
+
+## 2026-12-14 — Red Squirrel's "Audiobook Studio" (Gemini TTS) received
+- Owner handoff via Dark King. Zip unpacked (read only, nothing installed or run) at `C:\Users\hexti\rings-of-dust-tools\audiobook-studio\` — outside this repo; it's a third party's tool, not committed here.
+- Code check: only calls Google Gemini; Flask binds 127.0.0.1:5055; no other network/exec. No key inside.
+- What it is: **single-narrator** Gemini TTS (`gemini-3.8-flash-tts`), one designed voice for the whole book, ~4,000-char pieces, MP3 per chapter. No multi-cast inside a piece, no SFX/music.
+- Our book (audiobook/build, 34 files): **808,429 chars ≈ 227 requests ≈ ~16 h audio**. At Paid Tier 1's 100 requests/day → ~3 days. Red Squirrel's observed cost: ~$8–10 for 515k chars/10 h → ours roughly scales to ~$13–16 (his rate, not a quote).
+- Fit: cannot replace the ElevenLabs full-cast production (Part One has ~17 characters, SFX, music). Could produce a cheap **single-narrator edition** of the whole novel from the existing build files (needs a tiny converter: `[[BREAK]]` → `---`).
+- Owner decision pending. Rules carried over: owner puts the key in gemini_key.txt himself; ask before any paid request; never edit the manuscript.
