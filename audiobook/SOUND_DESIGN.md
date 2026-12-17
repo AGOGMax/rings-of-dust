@@ -82,3 +82,4 @@ Multilingual v2 has no emotion tags. Per line: (1) punctuation/phrasing, (2) Edi
 - Our book (audiobook/build, 34 files): **808,429 chars ≈ 227 requests ≈ ~16 h audio**. At Paid Tier 1's 100 requests/day → ~3 days. Red Squirrel's observed cost: ~$8–10 for 515k chars/10 h → ours roughly scales to ~$13–16 (his rate, not a quote).
 - Fit: cannot replace the ElevenLabs full-cast production (Part One has ~17 characters, SFX, music). Could produce a cheap **single-narrator edition** of the whole novel from the existing build files (needs a tiny converter: `[[BREAK]]` → `---`).
 - Owner decision pending. Rules carried over: owner puts the key in gemini_key.txt himself; ask before any paid request; never edit the manuscript.
+- **Decision 2026-12-16 (owner, via Dark King): stay on ElevenLabs, park the Gemini toolkit.** No single-narrator edition. Toolkit stays unpacked at `C:\Users\hexti\rings-of-dust-tools\audiobook-studio\`; nothing installed or run, no Google key.
