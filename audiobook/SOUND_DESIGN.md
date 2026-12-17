@@ -90,3 +90,12 @@ Multilingual v2 has no emotion tags. Per line: (1) punctuation/phrasing, (2) Edi
   4. Watch accents on foreign characters' lines. Use explicit accent wording and re-check those lines after rendering.
   Standing rules still apply: ask the owner before anything that spends credits; listen back before calling a render done.
 - **Restart requested 2026-12-16 (owner, via Dark King):** start the production over using Red Squirrel's rules, keeping the full cast (not his single narrator). Plan and costs are in `audiobook/RESTART_PLAN.md`. The current project `eeVIfOiNThtYoqsRgd64` stays untouched as the fallback; the restart will be a new project. **Nothing created or rendered yet: waiting for the owner's go on the engine and plan.**
+
+## 2026-12-16 — Restart Part 1 pilot: progress (paused, usage limit)
+- New project created (Multi cast, Multilingual v2) from rebuilt `dist/Rings_of_Dust_First_Spark_Part1.epub` (current manuscript, Friedrich fix in). Bookshelf name "Rings of Dust", newest; URL id 476a058e8a731b39a114c4e27a86aa6f. Old project eeVIfOiNThtYoqsRgd64 untouched.
+- Cast set at creation: Narrator=First Spark Narrator, Leora, Marta (German), Anton Weiss, Croft, Fekete, Sorokina, "Lead Sponsor Envoy"=Lead Sponsor, "Armed Sponsor Guard"=Lead Officer. Arya still Lily Wolff (Amara HQ not findable). "Unnamed speaker"=Sully, unchecked. Kessler, Van den Berg, Report Reader not detected: add in editor.
+- 24 pronunciation rules filled from PRONUNCIATIONS.md + cyclic. brazier/lux/myrrh left blank.
+- Creation auto-rendered only a few paragraphs (~1,100 credits). Credits used this cycle: 1,492 / 281,729.
+- Speaker fixes still to do vs old project: Latin (Aperiat→Marta, Quaerimus→Sorokina, Sigilletur→Fekete); "That is what you have been trying to show us." / "And inside the mine—" / "You have been inside." → Fekete (new had Croft); "You already gave it one." → Narrator? (old) vs Anton (new); Ch9 two officer lines → Lead Officer; Ch10 all 12 report blocks → Report Reader; check "Tonight." pair order; Kessler line "What we build."
+- Old project has ~10 owner in-editor text edits not in the manuscript (e.g. "We'll send signal every hour, at the top of the hour.", "And you came out?", "She glowered at him"). Owner to decide whether to port.
+- Not yet: full render, 3 takes on key passages, Marta playback 80, listening checklist.
