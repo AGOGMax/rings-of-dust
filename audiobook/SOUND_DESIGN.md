@@ -89,3 +89,4 @@ Multilingual v2 has no emotion tags. Per line: (1) punctuation/phrasing, (2) Edi
   3. Key passages get 3 takes; keep the best.
   4. Watch accents on foreign characters' lines. Use explicit accent wording and re-check those lines after rendering.
   Standing rules still apply: ask the owner before anything that spends credits; listen back before calling a render done.
+- **Restart requested 2026-12-16 (owner, via Dark King):** start the production over using Red Squirrel's rules, keeping the full cast (not his single narrator). Plan and costs are in `audiobook/RESTART_PLAN.md`. The current project `eeVIfOiNThtYoqsRgd64` stays untouched as the fallback; the restart will be a new project. **Nothing created or rendered yet: waiting for the owner's go on the engine and plan.**
