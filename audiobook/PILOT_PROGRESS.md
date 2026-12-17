@@ -13,8 +13,8 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 | Project created from current-manuscript EPUB, Multilingual v2, 24+1 pronunciations | done |
 | Cast matches old project (Latin → Marta / Sorokina / Fekete; "What we build." → Kessler; Ch9 officer lines → Armed Sponsor Guard; Ch10 report ×12 → Report Reader) | done |
 | Anton Weiss voice renders | done (test line Ch2 rendered OK) |
-| Render all of Part 1 (one take) | in progress |
-| 3 takes on key passages | not started |
+| Render all of Part 1 (one take) | done: "Generate all" quote 44,443 for 247 paragraphs; ElevenLabs shows "All paragraphs are generated" |
+| 3 takes on key passages | in progress: 22 opening-chapter lines (Latin + Marta/Fekete/Croft/Kessler/Sorokina dialogue) + 12 Ch10 report blocks, 2 extra takes each. Retakes verified free (Aperiat ×2: no change in credits) |
 | Marta Playback Volume 80 on all her segments | not started |
 | Listening checklist | not started |
 
@@ -22,6 +22,7 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 | When (MT) | Cycle used | Pilot used | Balance |
 |---|---|---|---|
 | 2026-12-16 ~21:30 | 2,299 | 1,905 | 279,430 |
+| 2026-12-16 ~21:50 | 47,273 | 46,879 | 234,456 |
 
 ## Flags for the owner (morning)
 - Ceremony questions ("That is what you have been trying to show us.", "And inside the mine—", "You have been inside.") are Croft here; the old project had Fekete. The manuscript reads as Croft ("a man like Croft").
