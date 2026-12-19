@@ -199,6 +199,10 @@ Owner: "The 1.1 sounds good with Mike, so let's keep the 1.1 throughout on Mike.
 | Chapter | Done | Held | Cycle used after |
 |---|---|---|---|
 | Nine | 16 | 4 | 93,911 |
+| One | 8 | 5 | |
+| Two | 11 | 6 | |
+| Three | 11 | 5 | |
+| Four | 11 | 5 | see next check |
 
 ## 2026-12-18: Narrator too bassy and gruff (owner, via Dark King)
 Owner: "There's too much bass in the narrator's voice, and it's a little too gruff."
