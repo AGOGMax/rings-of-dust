@@ -189,29 +189,30 @@ Owner: "Mike's is slow. It needs to be like 1.1x if we can get it there."
 
 ## 2026-12-19: Mike at 1.10 everywhere (owner, via Dark King)
 Owner: "The 1.1 sounds good with Mike, so let's keep the 1.1 throughout on Mike." / "do the shared ones too, and the 617 is OK"
-**STATE: DONE for 184 of Mike's 228 paragraphs. 44 are waiting on other voices (list below).**
-- **Spent 617 credits**, exactly the limit, only on "Evidently." (243), "What we build." (46) and "I don't know…" (328). The other 181 takes were free. Cycle used 94,528, balance **187,201**.
-- Checked after a reload: all 184 have Mike saved at 1.10 with today's new take selected; the 44 waiting ones are untouched; no text changed. **Not checked: how it sounds.**
-- The override is per segment. Other speakers in shared paragraphs keep their own settings, but got new readings. Old takes are in each line's history.
-- Marta lines that got a new reading: only "Evidently." and "I don't know…". Her other 11 are untouched.
-- Most of the 184 have one free retake left; the three paid lines have two.
-- Editor quirks: changing the Speed slider by keyboard shows 1.10 but doesn't save (click the track). Saving can lag a second or two.
+**STATE: DONE for 224 of Mike's 228 paragraphs. Only the guard's 4 are left; they wait for the owner's voice pick.**
+- First run: 184 paragraphs, **617 credits** ("Evidently." 243, "What we build." 46, "I don't know…" 328); the other 181 were free.
+- Second run (12:15 to 12:25): the 40 shared with Anton or Leora, **all free**. Cycle used still 94,528, balance **187,201**.
+- Checked after a reload: all 40 have Mike at 1.10, the new take selected, the other voices' settings unchanged, and the text unchanged. **Not checked: how it sounds.** Anton, Leora and some Arya lines got new readings; the old takes are in each line's history.
+- The speed override is per segment. Every one of the 40 still has a free retake.
+- Editor quirks: changing the Speed slider by keyboard shows 1.10 but doesn't save (click the track). Saving can lag a second or two. The tick on a new take only shows after reselecting the paragraph.
+- **Out of date now:** the downloaded Chapters Two and Eight, and the Chapter Two trial clips, use the takes from before the second run.
 
-**Waiting (44 paragraphs, still at normal speed).** Do these at 1.10 in the same render as the new voices.
-| Chapter | Done | Waiting | Length before → now |
-|---|---|---|---|
-| Opening | 79 | 0 | 22:43 → 21:10 |
-| One | 8 | 5 | 4:11 → 4:04 |
-| Two | 11 | 6 | 3:46 → 3:33 |
-| Three | 11 | 5 | 2:40 → 2:33 |
-| Four | 11 | 5 | 3:04 → 2:56 |
-| Five | 9 | 5 | 2:45 → 2:39 |
-| Six | 14 | 6 | 2:57 → 2:50 |
-| Seven | 9 | 1 | 2:54 → 2:47 |
-| Eight | 15 | 7 (1 is the guard) | 3:29 → 3:19 |
-| Nine | 16 | 4 (3 are the guard) | 3:07 → 2:53 |
-| Ten | 1 | 0 | 2:51 → 2:50 |
-| **Total** | **184** | **44** (40 Anton/Leora, 4 guard) | about 54:27 → 51:34 |
+**Still waiting:** Eight 2:46, Nine 0:58, 1:04 and 1:59 (guard). Do them at 1.10 in the same render as his new voice.
+
+| Chapter | Before any 1.10 | Now |
+|---|---|---|
+| Opening | 22:43 | 21:10 |
+| One | 4:11 | 4:01 |
+| Two | 3:46 | 3:34 |
+| Three | 2:40 | 2:31 |
+| Four | 3:04 | 2:54 |
+| Five | 2:45 | 2:37 |
+| Six | 2:57 | 2:46 |
+| Seven | 2:54 | 2:45 |
+| Eight | 3:29 | 3:18 |
+| Nine | 3:07 | 2:54 |
+| Ten | 2:51 | 2:50 |
+| **Total** | about 54:27 | **51:20** |
 
 **Voice tracks: all 11 chapters unmuted (2026-12-19).** The Opening and Two to Eight had been muted, cause unknown. Unmuted on Dark King's call (the owner is being told), confirmed after a reload; lengths and credits unchanged. **Check mute at the end of every run.** Fix: the speaker icon left of the timeline, once per chapter.
 
