@@ -35,27 +35,37 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 
 ## 2026-12-18: Marta recast + port of old edits (owner, via Dark King)
 Owner: "Marta's [voice] is way too grating… We need an evil but more palatable voice for Marta." Also on the old edits: "Port them".
-**STATE: NOT decided. One front-runner; the owner is still auditioning the "villain female" list. Cast unchanged, nothing re-rendered, 0 credits spent.**
+**STATE: voice FINAL (Petra). Waiting on the owner's "go" to render. Cast unchanged, nothing re-rendered, 0 credits spent.**
 
-**Front-runner, not final (2026-12-18, via Dark King):** **Marta - Calm and Sophisticated Narrator**, voice ID `yOhXTwcNX7GiQq8AsROm`.
-- His words: "I like the one that is more calm, sophisticated, English, Polish. It's the 5th one down on the page."
-- Confirmed in the Voice Library (search "marta", 5th row): English, Polish accent, female, narration, professional voice, 1x credit rate, 2-year notice period if the owner withdraws it.
-- ElevenLabs tags it "young" and "classy"; Marta is written as an older German. The owner chose it by ear.
+**Owner's final pick (2026-12-18, via Dark King):** **Petra - Expressive, Rich and Dramatic**, voice ID `ztyYYqlYMny7nllhThgo`.
+- His words: "It's the second Petra down, the fourth one down. Petra, expressive, rich, and dramatic. That's the one we want for Marta."
+- Confirmed in the Voice Library: English, hard German accent, female, middle-aged, characters, professional voice, 1x credit rate (no surcharge), 2-year notice period. ElevenLabs lists her as verified for `eleven_multilingual_v2`, the model this project uses.
+- Not the same as "Petra - Captivating, Subtle & Warm" (`B1XJcNFgnONPp6VvKGJ6`).
 - Not yet added to My Voices.
+- Out: "Marta - Calm and Sophisticated Narrator" (`yOhXTwcNX7GiQq8AsROm`).
 
-Once the owner names the voice and says "go":
-1. Port edits #2, #3 and #9 first (they are Marta's lines), so nothing is rendered twice.
-2. Add the voice, assign it to Marta in the new project only, Playback Volume back to 100.
-3. Render her 13 paragraphs (1,058 chars). Two of them ("Evidently…", "I don't know…", 575 chars) also contain narration, so they need rendering again if the narrator's voice changes later.
-4. Three takes on her 10 key lines.
+**Render cost: 1,060 credits** for 13 paragraphs = 1,058 chars now, +2 from edit #9 (#2 and #3 don't change length). Assumes billing by whole paragraph; check ElevenLabs' own quote before generating.
+
+Ready to run on "go" (nothing below has been applied in the project yet):
+1. Add Petra to My Voices and assign her to Marta, in the new project only. Playback Volume back to 100.
+2. Render the shortest line first ("Yes.", 6 credits). Check that the old take is still in Generation History and can be selected. If it isn't, stop and tell the owner.
+3. Apply the three edits in her lines:
+   - #2, block 61: "It is continuous in there, not cyclic. The six minutes is what leaks out."
+   - #3, block 64: "As far as the first chamber, yes."
+   - #9, block 79: "Then it stops." "Document everything until it does." (space added between the quotes; the old project had none)
+4. Render the rest: blocks 17, 19, 22, 34, 59, 61, 64, 66, 70, 72, 77, 79, 98.
+5. Three takes on her 10 key lines, then the owner picks by ear.
+
+Fallback: the old project is untouched and still has the old Marta's audio.
+Blocks 66 and 70 also contain narration (49 and 26 chars). If the narrator's voice changes later, they need rendering again, up to 575 credits if billed by whole paragraph.
 
 Direction for the menace: Multilingual v2 has no direction box, and any direction typed into the text is read aloud. So it comes from voice settings and take choice.
 - Intent: quiet, certain, never raises her voice; unhurried; no warmth; lines end flat and final.
-- Start with: stability about 60, style 0, speed about 0.95. If she sounds too kind, lower stability to about 45 for more variety between takes.
+- Petra is naturally expressive, so hold her back: start with stability about 65, style 0, speed about 0.95. If she goes flat, lower stability to about 50.
 - Check the cost before re-rendering with changed settings; only same-settings retakes are proven free.
 - Lines that carry the menace: "You have been standing outside for forty seconds." / the Latin / "Evidently." / "The entry is the cost of the confirmation." / "Then it stops." / "Coffee."
 
-Other candidates, still open (Voice Library previews are free; ▶ on each card):
+Earlier shortlist, not chosen (Voice Library previews are free; ▶ on each card):
 1. Juliet - Dark Villain Character: "cold, controlled, and menacing". American.
 2. Kristen – Cold Evil Queen Villain: calm, regal, quiet menace. American.
 3. Jessica Anne Bogart - Eloquent Villain: "cruel and calm". American.
