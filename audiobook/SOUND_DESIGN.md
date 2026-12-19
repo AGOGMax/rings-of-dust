@@ -158,3 +158,35 @@ Lines = separate speaking parts.
 ### Order, so nothing is paid for twice
 - Settle Mike's speed first, then this trial, then render.
 - 45 paragraphs contain Anton or Leora. The 40 that also have Mike were left out of his 1.10 pass (done 2026-12-19 for everything else); do them once the voices are settled.
+
+## 2026-12-19: Room sound measured on the new renders, and the Chapter Two trial
+**This replaces the measurements in the plan above.** Owner OK'd the download ("OK to download the audiobook files"): Opening, Two, Eight, Ten as Paragraphs ZIPs, 44 MB, 0 credits. A Paragraphs ZIP includes the voices even when the chapter's track is muted.
+- Audio is outside the repo, not committed: `C:\Users\hexti\rings-of-dust-audio\` (scripts in `scripts\`).
+- **Correction: Leora is clean.** The room sound reported earlier came from the old project's export, which probably had background sound under her lines. Anton is mostly clean too. Nothing measured here supports re-cloning or recasting either of them.
+
+**What makes it sound like different rooms**
+1. Loudness: the other characters play 4 to 9 dB louder than Mike.
+2. Tone: each voice has a different balance of low and high.
+3. ElevenLabs drops to dead silence between speakers (about -88 dB), so any room tone switches on and off with the voice.
+
+**Voices, worst first** (pause level is relative to speech; lower is cleaner)
+| # | Voice | Measured | Meaning |
+|---|---|---|---|
+| 1 | Lead Officer (guard) | very little low end (120-300 Hz at -19.5 dB, others -3 to -8), nothing above 14 kHz, 9 dB louder than Mike | squeezed into a radio-like band. One 1.4 s line only |
+| 2 | Report Reader | steady -42 to -45 dB in pauses, slowest fade after words | real room or hiss, but alone in Chapter Ten |
+| 3 | Croft | steady -45 to -48 dB after words | some room or hiss |
+| 4 | Anton | short tail, then -58 dB or lower; boomy | mostly tone |
+| 5 | Arya | -56 to -66 dB; dull | tone and loudness |
+| 6 | Leora | -61 dB or lower; thin and bright | tone only |
+| 7 | Lead Sponsor, Sorokina, Petra, Fekete, Mike | about -60 dB or lower | clean |
+
+Kessler not measured (one 16-character line).
+
+**Trial:** Chapter Two, "Because it isn't physics anymore…" to "Yes." (62 s; now about 0:45 to 1:47). Files `ChapterTwo_trial_BEFORE.mp3` and `ChapterTwo_trial_AFTER.mp3`.
+- Mike is at 1.10 in only one of the four paragraphs; the other three contain Anton or Leora and use the current takes.
+- Loudness: Mike +2.8 dB, Anton +0.2, Arya -3.2, Leora -1.8. Spread between voices 5.1 to 1.8 dB.
+- Tone: gentle EQ, 4 dB at most. Anton less boomy, Leora fuller and less sharp, Arya clearer.
+- One faint shared stone-room echo on everyone; one continuous quiet air and generator hum, about 28 dB under the voices.
+- Both files have the same overall loudness, so the comparison is fair.
+- No noise removal: these four didn't need it.
+- Not checked by ear.
