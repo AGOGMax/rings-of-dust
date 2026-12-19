@@ -35,9 +35,27 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 
 ## 2026-12-18: Marta recast + port of old edits (owner, via Dark King)
 Owner: "Marta's [voice] is way too grating… We need an evil but more palatable voice for Marta." Also on the old edits: "Port them".
-**STATE: waiting on the owner to pick Marta's voice. Nothing re-rendered yet.**
+**STATE: voice picked, waiting on the owner's "go". Cast unchanged, nothing re-rendered, 0 credits spent.**
 
-Marta shortlist (Voice Library previews are free; ▶ on each card):
+**Owner's pick (2026-12-18, via Dark King):** **Marta - Calm and Sophisticated Narrator**, voice ID `yOhXTwcNX7GiQq8AsROm`.
+- His words: "I like the one that is more calm, sophisticated, English, Polish. It's the 5th one down on the page."
+- Confirmed in the Voice Library (search "marta", 5th row): English, Polish accent, female, narration, professional voice, 1x credit rate, 2-year notice period if the owner withdraws it.
+- ElevenLabs tags it "young" and "classy"; Marta is written as an older German. The owner chose it by ear.
+- Not yet added to My Voices.
+
+On "go":
+1. Port edits #2, #3 and #9 first (they are Marta's lines), so nothing is rendered twice.
+2. Add the voice, assign it to Marta in the new project only, Playback Volume back to 100.
+3. Render her 13 paragraphs (1,058 chars). Two of them ("Evidently…", "I don't know…", 575 chars) also contain narration, so they need rendering again if the narrator's voice changes later.
+4. Three takes on her 10 key lines.
+
+Direction for the menace: Multilingual v2 has no direction box, and any direction typed into the text is read aloud. So it comes from voice settings and take choice.
+- Intent: quiet, certain, never raises her voice; unhurried; no warmth; lines end flat and final.
+- Start with: stability about 60, style 0, speed about 0.95. If she sounds too kind, lower stability to about 45 for more variety between takes.
+- Check the cost before re-rendering with changed settings; only same-settings retakes are proven free.
+- Lines that carry the menace: "You have been standing outside for forty seconds." / the Latin / "Evidently." / "The entry is the cost of the confirmation." / "Then it stops." / "Coffee."
+
+Earlier shortlist, not chosen (Voice Library previews are free; ▶ on each card):
 1. Juliet - Dark Villain Character: "cold, controlled, and menacing". American.
 2. Kristen – Cold Evil Queen Villain: calm, regal, quiet menace. American.
 3. Jessica Anne Bogart - Eloquent Villain: "cruel and calm". American.

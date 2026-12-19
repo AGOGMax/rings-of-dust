@@ -56,7 +56,7 @@ Generation auto-started on create; ~47k characters.
 | Detected role | Voice assigned | Status |
 |---|---|---|
 | Narrator | **The First Spark Narrator** (owner mic clone) | set |
-| Marta | **Marta Von Grutzen (German)** | set 2026-09-27 |
+| Marta | **Marta Von Grutzen (German)** → Marta - Calm and Sophisticated Narrator (`yOhXTwcNX7GiQq8AsROm`) | owner picked the new voice 2026-12-18; swap pending his "go" |
 | Dr. Leora Henning | **Leora Henning** (owner mic clone) | set |
 | Anton Weiss | John Doe Intimate (auto) | **owner will record Anton; swap in-project, regenerate his lines** |
 | Arya Calder | Amara HQ (auto) | placeholder |
@@ -154,3 +154,8 @@ lands a period without leaning on it.
 - Vera Sorokina, Pieter Van den Berg, Lead Sponsor, Lead Officer: project characters switched to their designed voices (verified in Characters list).
 - Re-rendered: Part One "Quaerimus…" (now Sorokina); Chapter Eight: 6 Lead Sponsor/Officer paragraphs; Chapter Nine: 3 Lead Officer paragraphs.
 - Chapter Ten "Aftermath": all 12 report blocks ("Classified Report — Eyes Only" … "Stone retains memory. Do not return.") assigned to **Report Reader** and rendered (~2,000 credits). Chapter title stays Narrator. The unverified clone renders fine.
+
+## 2026-12-18: Marta recast (owner pick)
+- Owner: current Marta is "way too grating", "way too harsh"; wants "evil but more palatable".
+- Picked: **Marta - Calm and Sophisticated Narrator**, voice ID `yOhXTwcNX7GiQq8AsROm` (Voice Library, English, Polish accent, smooth and calm).
+- Replaces "Marta Von Grutzen (German)" in the new Part 1 project only, once the owner says go. Not swapped yet.
