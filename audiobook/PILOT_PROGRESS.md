@@ -33,6 +33,37 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 - Arya Calder: stand-in voice Lily Wolff (old project's stand-in, Amara HQ, isn't findable). Neither was owner-picked.
 - The old project has ~10 lines the owner edited in ElevenLabs that aren't in the manuscript (e.g. "We'll send signal every hour, at the top of the hour.", "And you came out?", "She glowered at him", "It is continuous in there, not cyclic."). Rendered here from the manuscript; port them only on the owner's word.
 
+## 2026-12-18: Marta recast + port of old edits (owner, via Dark King)
+Owner: "Marta's [voice] is way too grating… We need an evil but more palatable voice for Marta." Also on the old edits: "Port them".
+**STATE: waiting on the owner to pick Marta's voice. Nothing re-rendered yet.**
+
+Marta shortlist (Voice Library previews are free; ▶ on each card):
+1. Juliet - Dark Villain Character: "cold, controlled, and menacing". American.
+2. Kristen – Cold Evil Queen Villain: calm, regal, quiet menace. American.
+3. Jessica Anne Bogart - Eloquent Villain: "cruel and calm". American.
+4. Ilona - Calm & Confident: 70-year-old woman, German accent, English. Closest accent; not built as a villain.
+5. Option: Voice Design from "German woman in her sixties speaking English with a clear German accent; low, smooth, controlled; menacing calm; cold rather than rasping; no harshness, no strain, no vocal fry". This is how the current Marta was made. Generating previews uses credits, so ask first.
+Accent: Marta is German, and voices 1–3 are American. A library voice won't add a German accent on its own.
+
+Old-project edits to port (all in the opening chapter, all owner text edits):
+| # | Manuscript (new project now) | Old project (owner's edit) |
+|---|---|---|
+| 1 | "It is cold." Fekete had arrived at her side. | "It is cold." (narration dropped) |
+| 2 | "It is continuous in there. Not cyclic. The six minutes is what leaks out." | "It is continuous in there, not cyclic. The six minutes is what leaks out." |
+| 3 | "As far as the first chamber. Yes." | "As far as the first chamber, yes." |
+| 4 | "And you came out." | "And you came out?" |
+| 5 | (none) | New narrator line after it: "She glowered at him" |
+| 6 | "What we build." Not a question. A recognition. | "What we build." Not a question, a recognition. |
+| 7 | "The ones who go in first. What will happen to them." | "The ones who go in first? What will happen to them." |
+| 8 | "We will send signal on the hour." | "We'll send signal every hour, at the top of the hour." |
+| 9 | "Then it stops. Document everything until it does." | "Then it stops.""Document everything until it does." |
+
+Cost estimate (Multilingual v2, 1 credit/char, charged per paragraph):
+- Marta's 13 paragraphs: 1,058 chars. #2, #3 and #9 fall inside these.
+- Other edited paragraphs: about 250.
+- **Total about 1,300 credits; ceiling 1,500.** Retakes of unchanged text are free, so the 3 takes on her key lines add nothing.
+- Marta's Playback Volume 80 gets reset to 100 when her voice is swapped, unless the owner wants to keep it.
+
 ## Blocked
 (none)
 
