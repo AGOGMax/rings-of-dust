@@ -119,6 +119,28 @@ Cost estimate (Multilingual v2, 1 credit/char, charged per paragraph):
 - **Total about 1,300 credits; ceiling 1,500.** Retakes of unchanged text are free, so the 3 takes on her key lines add nothing.
 - Marta's Playback Volume 80 gets reset to 100 when her voice is swapped, unless the owner wants to keep it.
 
+## 2026-12-19: Narration re-render with Mike (RUNNING)
+Owner's go (via Dark King): "go on Mike, up to 43,601 credits". Hard cap: cycle used must not pass **93,911** (50,310 + 43,601).
+- Includes all six edits (#1, #4, #5, #6, #7, #8).
+- How: new character "Narrator Mike" (voice `sK9x6ZfVqNFVgOBO3gjv`, default settings). Move each narration segment to it, then render paragraph by paragraph, pausing the player each time.
+- To resume: skip any paragraph whose top button says "Regenerate" and whose narration is already on "Narrator Mike".
+- First test (Chapter One, "That's not thermal error."): billed exactly 58; old take selectable and back again. Pass.
+- Tip: after clicking a take, move the cursor to another paragraph and back before clicking a different take, or the click does nothing.
+
+| Chapter | Plan | State | Cycle used after |
+|---|---|---|---|
+| One | 3,734 | done, exact | 54,044 |
+| Two | 3,200 | done, exact | 57,244 |
+| Three | 2,360 | done, exact | 59,604 |
+| Four | 2,595 | done, exact | 62,199 |
+| Five | 2,133 | done, exact | 64,332 |
+| Six | 2,463 | done (billing page lagged; exact with Seven) | |
+| Seven | 2,551 | done, exact | 69,346 |
+| Eight | 3,000 | done, exact | 72,346 |
+| Nine | 2,777 | done, exact with Ten | |
+| Ten | 22 | done, exact | 75,145 |
+| Opening (with the six edits) | 18,766 | in progress: text edits first, then move to Mike, then render | |
+
 ## 2026-12-18: Narrator too bassy and gruff (owner, via Dark King)
 Owner: "There's too much bass in the narrator's voice, and it's a little too gruff."
 **STATE: voice FINAL (Mike). Waiting on the owner's "go" to render. Cast unchanged, nothing rendered.**
