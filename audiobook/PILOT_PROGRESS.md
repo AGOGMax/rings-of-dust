@@ -64,6 +64,30 @@ Cost estimate (Multilingual v2, 1 credit/char, charged per paragraph):
 - **Total about 1,300 credits; ceiling 1,500.** Retakes of unchanged text are free, so the 3 takes on her key lines add nothing.
 - Marta's Playback Volume 80 gets reset to 100 when her voice is swapped, unless the owner wants to keep it.
 
+## 2026-12-18: Narrator too bassy and gruff (owner, via Dark King)
+Owner: "There's too much bass in the narrator's voice, and it's a little too gruff."
+**STATE: options in front of the owner. Nothing rendered.**
+- The project's Narrator is **First Spark Narrator** (Voice Design). Back in September it was deliberately "nudged older/gruffer/weathered" (CAST.md), which is likely where the gruffness comes from.
+- **Option 1, voice settings** (stability, similarity, style, speaker boost) on the current narrator:
+  - Plan: one ~300-character narration paragraph, 3 settings → about **900 credits** for samples. Needs the owner's OK before spending.
+  - Settings mostly change delivery. They can soften the gruffness a little but won't remove much bass.
+  - 1b: remix the narrator in Voice Design: "less gruff, smoother, lighter low end". This reverses the September nudge. Previews use credits, so ask first.
+- **Option 2, a lighter narrator** (Voice Library previews are free). Keeps the Scottish lilt the current narrator has:
+  - Mike - Scottish Edinburgh Storyteller: "mid-ranged, softer tones, clean and clear".
+  - Fraser - Glaswegian Storyteller: "calm, clear, grounded and warm".
+  - Archie - Warm, Clear and Storytelling: "warm… natural Scottish lilt".
+  - Non-Scottish alternative: Brian - Warm Clear Narrator (American, "smooth, close, dry studio sound").
+  - Skipped as gravelly: Adam (Classic Scottish Storyteller), Arkadius.
+- **Option 3, bass only, 0 credits:** cut the low end on the exported files. ffmpeg is installed here, e.g. `ffmpeg -i in.mp3 -af "lowshelf=f=200:g=-4" out.mp3`.
+  - It fixes boominess, not gruffness.
+  - The chapter export is one mixed file, so the cut hits every voice, not just the narrator.
+  - I know of no EQ option in ElevenLabs' export.
+- **Full Part 1 cost for option 1 or 2:**
+  - Narration appears in 263 of 289 manuscript paragraphs, about 45,900 of 46,799 chars. That is about **44,000–45,000 credits** (the original "Generate all" quote was 44,443).
+  - Bundled with the Marta recast and the ported edits: adds only ~100–300, because Marta's paragraphs with narration are already counted.
+  - Bundle about **45,000**; balance 234,456 → about 189k after. Retakes of the 34 key paragraphs stay free.
+- **Order:** owner picks Marta and the narrator approach by ear → I port the edits → swap both voices → one render → 3 takes on key lines.
+
 ## Blocked
 (none)
 
