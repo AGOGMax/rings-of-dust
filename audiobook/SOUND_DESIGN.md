@@ -130,7 +130,7 @@ Lines = separate speaking parts.
 | Lead Sponsor | 7 | 325 | Eight | designed | low |
 | Croft | 6 | 174 | Opening | designed | unclear |
 | Fekete | 4 | 130 | Opening | designed | low, measured |
-| Lead Officer | 4 | 89 | Eight, Nine | designed | low |
+| Lead Officer (armed guard) | 4 | 89 | Eight, Nine | designed | **worst: owner says he sounds like he's on a radio. Being recast first** |
 | Sorokina | 1 | 241 | Opening | designed | low, measured |
 | Kessler | 1 | 16 | Opening | designed | unclear |
 
@@ -157,4 +157,4 @@ Lines = separate speaking parts.
 
 ### Order, so nothing is paid for twice
 - Settle Mike's speed first, then this trial, then render.
-- 45 paragraphs contain Anton or Leora. Leave those out of Mike's 1.10 pass until their voices are settled.
+- 45 paragraphs contain Anton or Leora. The 40 that also have Mike were left out of his 1.10 pass (done 2026-12-19 for everything else); do them once the voices are settled.

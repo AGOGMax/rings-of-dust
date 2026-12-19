@@ -189,24 +189,54 @@ Owner: "Mike's is slow. It needs to be like 1.1x if we can get it there."
 
 ## 2026-12-19: Mike at 1.10 everywhere (owner, via Dark King)
 Owner: "The 1.1 sounds good with Mike, so let's keep the 1.1 throughout on Mike." / "do the shared ones too, and the 617 is OK"
-**STATE: IN PROGRESS.**
-- Spending limit **617 credits**, only for "Evidently.", "What we build." and "I don't know…" (opening chapter). Everything else must be free. Baseline: cycle used 93,911.
-- Hold: any paragraph with Anton, Leora or the Armed Sponsor Guard (their voices are still being settled).
-- The override is per segment: the other speaker in a shared paragraph keeps their own settings (tested on Chapter Nine, "The hum deepened…").
-- To resume: a paragraph is done if Mike's segments show speed 1.10 under "Override voice settings" and the newest take is after 11:00 on 2026-12-19.
-- Editor quirk: changing the Speed slider by keyboard shows 1.10 but doesn't save. Click the track instead, then move away and back to confirm.
+**STATE: DONE for 184 of Mike's 228 paragraphs. 44 are waiting on other voices (list below).**
+- **Spent 617 credits**, exactly the limit, only on "Evidently." (243), "What we build." (46) and "I don't know…" (328). The other 181 takes were free. Cycle used 94,528, balance **187,201**.
+- Checked after a reload: all 184 have Mike saved at 1.10 with today's new take selected; the 44 waiting ones are untouched; no text changed. **Not checked: how it sounds.**
+- The override is per segment. Other speakers in shared paragraphs keep their own settings, but got new readings. Old takes are in each line's history.
+- Marta lines that got a new reading: only "Evidently." and "I don't know…". Her other 11 are untouched.
+- Most of the 184 have one free retake left; the three paid lines have two.
+- Editor quirks: changing the Speed slider by keyboard shows 1.10 but doesn't save (click the track). Saving can lag a second or two.
 
-| Chapter | Done | Held | Cycle used after |
+**Waiting (44 paragraphs, still at normal speed).** Do these at 1.10 in the same render as the new voices.
+| Chapter | Done | Waiting | Length before → now |
 |---|---|---|---|
-| Nine | 16 | 4 | 93,911 |
-| One | 8 | 5 | |
-| Two | 11 | 6 | |
-| Three | 11 | 5 | |
-| Four | 11 | 5 | 93,911 |
-| Five | 9 | 5 | |
-| Six | 14 | 6 | |
-| Seven | 9 | 1 | |
-| Eight | 15 | 7 | 93,911 |
+| Opening | 79 | 0 | 22:43 → 21:10 |
+| One | 8 | 5 | 4:11 → 4:04 |
+| Two | 11 | 6 | 3:46 → 3:33 |
+| Three | 11 | 5 | 2:40 → 2:33 |
+| Four | 11 | 5 | 3:04 → 2:56 |
+| Five | 9 | 5 | 2:45 → 2:39 |
+| Six | 14 | 6 | 2:57 → 2:50 |
+| Seven | 9 | 1 | 2:54 → 2:47 |
+| Eight | 15 | 7 (1 is the guard) | 3:29 → 3:19 |
+| Nine | 16 | 4 (3 are the guard) | 3:07 → 2:53 |
+| Ten | 1 | 0 | 2:51 → 2:50 |
+| **Total** | **184** | **44** (40 Anton/Leora, 4 guard) | about 54:27 → 51:34 |
+
+**⚠ Voice track muted in 8 chapters** (Opening, Two to Eight), found at the end of this run. Saved in the project. Not caused by any step I know of; left as is until the owner says. Fix: the speaker icon left of the timeline, once per chapter.
+
+**Armed Sponsor Guard ("sounds like he's on a radio")**: no effect, fade, volume change or line override on his clips, and he uses the same model as everyone. The designed voice "Lead Officer" is the likely cause. Recast waits for the owner's pick.
+| Where | Line | Whole paragraph (billed) |
+|---|---|---|
+| Eight, 2:46 | "What the hell is it doing?" | 80 |
+| Nine, 0:58 | "Stand away from the equipment!" | 124 |
+| Nine, 1:04 | "Copy it. Now." | 303 |
+| Nine, 1:59 | "Don't touch—" | 42 |
+His own words are 89 characters; with Mike's narration around them the render is **549 credits**. The voice isn't used anywhere else.
+
+Marta's times now (opening chapter):
+| Time | Line |
+|---|---|
+| 6:12, 6:21, 6:45 | "Yes." / "You have been standing outside…" / "Tonight." |
+| 9:53 | Aperiat fons… (Latin) |
+| 15:52, 15:56, 16:09 | "Yes." / "It is continuous in there…" / "As far as the first chamber, yes." |
+| 16:15 | "Evidently." (new take 11:50) |
+| 16:54 | "I don't know…" (new take 11:51) |
+| 17:23 | "They were told what I know…" |
+| 18:13, 18:16 | "Yes." / "Then it stops." |
+| 21:01 | "Coffee." |
+
+Mike spots: opening 0:00, 10:17 (invocation), 15:21 ("The resonance lasted six minutes…"), 20:49 (quiet ending); Nine 1:40 (tense).
 
 ## 2026-12-18: Narrator too bassy and gruff (owner, via Dark King)
 Owner: "There's too much bass in the narrator's voice, and it's a little too gruff."
