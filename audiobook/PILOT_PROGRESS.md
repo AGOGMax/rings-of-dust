@@ -187,6 +187,19 @@ Owner: "Mike's is slow. It needs to be like 1.1x if we can get it there."
 - No project-wide gap setting. The docs say clips can be trimmed on the timeline; not tested.
 - Room-sound plan: SOUND_DESIGN.md, 2026-12-19. Hold back the 45 paragraphs with Anton or Leora until that is settled.
 
+## 2026-12-19: Mike at 1.10 everywhere (owner, via Dark King)
+Owner: "The 1.1 sounds good with Mike, so let's keep the 1.1 throughout on Mike." / "do the shared ones too, and the 617 is OK"
+**STATE: IN PROGRESS.**
+- Spending limit **617 credits**, only for "Evidently.", "What we build." and "I don't know…" (opening chapter). Everything else must be free. Baseline: cycle used 93,911.
+- Hold: any paragraph with Anton, Leora or the Armed Sponsor Guard (their voices are still being settled).
+- The override is per segment: the other speaker in a shared paragraph keeps their own settings (tested on Chapter Nine, "The hum deepened…").
+- To resume: a paragraph is done if Mike's segments show speed 1.10 under "Override voice settings" and the newest take is after 11:00 on 2026-12-19.
+- Editor quirk: changing the Speed slider by keyboard shows 1.10 but doesn't save. Click the track instead, then move away and back to confirm.
+
+| Chapter | Done | Held | Cycle used after |
+|---|---|---|---|
+| Nine | 16 | 4 | 93,911 |
+
 ## 2026-12-18: Narrator too bassy and gruff (owner, via Dark King)
 Owner: "There's too much bass in the narrator's voice, and it's a little too gruff."
 **STATE: DONE, see the 2026-12-19 section above.**
