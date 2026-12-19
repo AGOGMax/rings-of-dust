@@ -27,6 +27,7 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 | 2026-12-16 ~21:50 | 47,273 | 46,879 | 234,456 |
 | 2026-12-16 ~22:55 (final) | 47,273 | **46,879** | **234,456** |
 | 2026-12-18 ~21:15 (Marta recast: 1,083; owner's narrator auditions: 1,954) | 50,310 | 47,962 | 231,419 |
+| 2026-12-19 ~10:00 (Mike narration + six edits: 43,601) | 93,911 | 91,563 | **187,818** |
 
 ## Flags for the owner (morning)
 - Ceremony questions ("That is what you have been trying to show us.", "And inside the mine—", "You have been inside.") are Croft here; the old project had Fekete. The manuscript reads as Croft ("a man like Croft").
@@ -49,8 +50,9 @@ Result:
 - Settings: stability 0.65, speed 0.95, style 0, volume 100.
 - The narration inside blocks 66 and 70 was rendered again with the same narrator voice and settings.
 - Not checked: how it sounds. Only text, speaker, volume, takes and line lengths were checked.
-- Still to port (other characters, not in this go): edits #1, #4, #5, #6, #7, #8.
+- Edits #1, #4, #5, #6, #7, #8 went in on 2026-12-19 with the Mike render.
 
+(Times below are from before the Mike render; see the 2026-12-19 section for current ones.)
 Where to listen (opening chapter, "The First Spark — Part One"), best villain lines first:
 | Time | Line |
 |---|---|
@@ -119,7 +121,10 @@ Cost estimate (Multilingual v2, 1 credit/char, charged per paragraph):
 - **Total about 1,300 credits; ceiling 1,500.** Retakes of unchanged text are free, so the 3 takes on her key lines add nothing.
 - Marta's Playback Volume 80 gets reset to 100 when her voice is swapped, unless the owner wants to keep it.
 
-## 2026-12-19: Narration re-render with Mike (RUNNING)
+## 2026-12-19: Narration re-render with Mike
+**STATE: DONE 2026-12-19 ~10:00 MT. Mike narrates all 11 chapters; the six edits are in. The owner needs to listen and pick takes.**
+- **Spent 43,601** (exactly the limit). Cycle used 93,911, balance **187,818**.
+
 Owner's go (via Dark King): "go on Mike, up to 43,601 credits". Hard cap: cycle used must not pass **93,911** (50,310 + 43,601).
 - Includes all six edits (#1, #4, #5, #6, #7, #8).
 - How: new character "Narrator Mike" (voice `sK9x6ZfVqNFVgOBO3gjv`, default settings). Move each narration segment to it, then render paragraph by paragraph, pausing the player each time.
@@ -139,11 +144,40 @@ Owner's go (via Dark King): "go on Mike, up to 43,601 credits". Hard cap: cycle 
 | Eight | 3,000 | done, exact | 72,346 |
 | Nine | 2,777 | done, exact with Ten | |
 | Ten | 22 | done, exact | 75,145 |
-| Opening (with the six edits) | 18,766 | in progress: text edits first, then move to Mike, then render | |
+| Opening (with the six edits) | 18,766 | done, exact | 93,911 |
+
+Checked after a page reload: all 228 narration paragraphs are on Mike with today's take selected, volume 100, text unchanged apart from the six edits, every other speaker unchanged. Line lengths fit the text. **Not checked: how it sounds.**
+
+Extra takes (12, all free; bill unchanged): "It is cold.", "And you came out?", "Evidently.", "What we build.", "The ones who go in first?…" and "I don't know…" now have 3 takes each from today.
+- The top button tells you the cost: "Regenerate" = free retakes left (hover shows how many, 2 per render); "Generate" = the next take is charged.
+- Every Mike-only paragraph still has 2 free retakes.
+
+Old narration takes are in each paragraph's Generation History; clicking one brings the old narrator back for that paragraph.
+
+Where to hear Mike:
+| Chapter | Time | What |
+|---|---|---|
+| Opening | 0:00 | Title, then the sponsors arriving |
+| Opening | 11:05 | The invocation in English, slow |
+| Opening | 16:30 | "The resonance lasted six minutes…" |
+| Opening | 22:20 | Quiet: "Her mother had known it…" to the end |
+| Nine | 1:49 | Tense: "The hum deepened. The walls began to glow…" |
+
+The opening chapter is now 22:43 (was 24:32), so all earlier times moved. Marta's new times:
+| Time | Line |
+|---|---|
+| 6:41, 6:49, 7:15 | "Yes." / "You have been standing outside…" / "Tonight." |
+| 10:40 | Aperiat fons… (Latin) |
+| 17:04, 17:08, 17:22 | "Yes." / "It is continuous in there…" / "As far as the first chamber, yes." |
+| 17:28 | "Evidently." (takes 09:56*, 09:55, 09:46) |
+| 18:08 | "I don't know…" (takes 09:56*, 09:56, 09:47) |
+| 18:36 | "They were told what I know…" |
+| 19:27, 19:30 | "Yes." / "Then it stops." |
+| 22:33 | "Coffee." |
 
 ## 2026-12-18: Narrator too bassy and gruff (owner, via Dark King)
 Owner: "There's too much bass in the narrator's voice, and it's a little too gruff."
-**STATE: voice FINAL (Mike). Waiting on the owner's "go" to render. Cast unchanged, nothing rendered.**
+**STATE: DONE, see the 2026-12-19 section above.**
 
 **Owner's final pick (2026-12-18, via Dark King):** **Mike - Scottish Edinburgh Storyteller**, voice ID `sK9x6ZfVqNFVgOBO3gjv`.
 - His words: "after listening to more of those, we're going to go with Mike, Scottish Edinburgh storyteller."
@@ -207,7 +241,7 @@ Three takes: click the paragraph, then Edit panel → **Generation History**. �
 **Three-take paragraphs. Opening chapter (speaker → takes):**
 | Line | Speaker | Takes (MT) |
 |---|---|---|
-| "It is cold." | Fekete | 22:38*, 22:38, 22:30 |
+| "It is cold." | Fekete | Dec 19: 09:57*, 09:57, 09:43 |
 | "Yes." | Marta (Petra, Dec 18) | 21:14*, 21:13, 21:05 |
 | "I understood Iceland to be cold…" | Fekete | 22:39*, 22:38, 22:30 |
 | "You have been standing outside for forty seconds." | Marta (Petra, Dec 18) | 21:14*, 21:13, 21:11 |
@@ -220,11 +254,11 @@ Three takes: click the paragraph, then Edit panel → **Generation History**. �
 | "It is continuous in there, not cyclic…" | Marta (Petra, Dec 18) | 21:15*, 21:11, 21:11 |
 | "You have been inside." | Croft | 22:40*, 22:40, 21:24 |
 | "As far as the first chamber, yes." | Marta (Petra, Dec 18) | 21:15*, 21:14, 21:11 |
-| "And you came out." | Croft | 22:40*, 22:40, 21:25 |
-| "Evidently." … | Marta (Petra, Dec 18) | 21:15*, 21:14, 21:10 |
-| "What we build." | Kessler | 22:40*, 22:40, 22:30 (+21:25, the old Croft take) |
-| "The ones who go in first…" | Croft | 22:40*, 22:40, 21:25 |
-| "I don't know. I know what happened to Friedrich…" | Marta (Petra, Dec 18) | 21:15*, 21:14, 21:11 |
+| "And you came out?" | Croft | Dec 19: 09:56*, 09:56, 09:46 |
+| "Evidently." … | Marta (Petra) + Mike | Dec 19: 09:56*, 09:55, 09:46 |
+| "What we build." | Kessler + Mike | Dec 19: 09:56*, 09:56, 09:46 |
+| "The ones who go in first?…" | Croft | Dec 19: 09:56*, 09:56, 09:47 |
+| "I don't know. I know what happened to Friedrich…" | Marta (Petra) + Mike | Dec 19: 09:56*, 09:56, 09:47 |
 | "Do they." | Croft | 22:41*, 22:41, 22:30 |
 | "They were told what I know…" | Marta (Petra, Dec 18) | 21:15*, 21:14, 21:11 |
 | "Then it stops." "Document everything until it does." | Marta (Petra, Dec 18) | 21:15*, 21:11, 21:11 |

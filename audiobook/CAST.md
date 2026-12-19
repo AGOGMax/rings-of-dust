@@ -55,7 +55,7 @@ Generation auto-started on create; ~47k characters.
 
 | Detected role | Voice assigned | Status |
 |---|---|---|
-| Narrator | **Mike - Scottish Edinburgh Storyteller** (`sK9x6ZfVqNFVgOBO3gjv`) | FINAL, owner 2026-12-18; not swapped in yet, pending his go. Until then: First Spark Narrator (designed), which stays in the account |
+| Narrator | **Mike - Scottish Edinburgh Storyteller** (`sK9x6ZfVqNFVgOBO3gjv`) | FINAL, owner 2026-12-18; rendered in all 11 chapters 2026-12-19 (character "Narrator Mike", default settings). First Spark Narrator (designed) stays in the account |
 | Marta | **Petra - Expressive, Rich and Dramatic** (`ztyYYqlYMny7nllhThgo`) | FINAL, owner 2026-12-18; rendered in the new Part 1 project the same day. Stability 0.65, speed 0.95 |
 | Dr. Leora Henning | **Leora Henning** (owner mic clone) | set |
 | Anton Weiss | John Doe Intimate (auto) | **owner will record Anton; swap in-project, regenerate his lines** |
