@@ -175,6 +175,18 @@ The opening chapter is now 22:43 (was 24:32), so all earlier times moved. Marta'
 | 19:27, 19:30 | "Yes." / "Then it stops." |
 | 22:33 | "Coffee." |
 
+## 2026-12-19: Mike speed test at 1.10 (owner, via Dark King)
+Owner: "Mike's is slow. It needs to be like 1.1x if we can get it there."
+**STATE: test line ready. WAITING for the owner to hear it and say go. Don't render the rest before that.**
+- Test line: Chapter Nine, 0:46, "The tunnel lights flared white-hot…" (266 characters). New take 11:05 selected; old take 09:37 kept.
+- 18.705 s → 15.544 s (17% shorter).
+- **Free**: cycle used stayed 93,911. It used one of the line's two free retakes.
+- How: Edit panel → "Override voice settings" → click the Speed track at 1.10. Per line only; Mike's character-wide setting is unchanged, and the effect of changing it is untested.
+- Cost for the rest: 227 paragraphs. 224 have a free retake left (expected 0). 3 are charged, **617 credits**: "Evidently." 243, "What we build." 46, "I don't know…" 328. Most it could cost if free retakes don't apply: 43,195.
+- 71 of the 228 also have another speaker, who gets re-read too.
+- No project-wide gap setting. The docs say clips can be trimmed on the timeline; not tested.
+- Room-sound plan: SOUND_DESIGN.md, 2026-12-19. Hold back the 45 paragraphs with Anton or Leora until that is settled.
+
 ## 2026-12-18: Narrator too bassy and gruff (owner, via Dark King)
 Owner: "There's too much bass in the narrator's voice, and it's a little too gruff."
 **STATE: DONE, see the 2026-12-19 section above.**

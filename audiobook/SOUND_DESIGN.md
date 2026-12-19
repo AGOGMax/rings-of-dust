@@ -99,3 +99,62 @@ Multilingual v2 has no emotion tags. Per line: (1) punctuation/phrasing, (2) Edi
 - Speaker fixes still to do vs old project: Latin (Aperiat→Marta, Quaerimus→Sorokina, Sigilletur→Fekete); "That is what you have been trying to show us." / "And inside the mine—" / "You have been inside." → Fekete (new had Croft); "You already gave it one." → Narrator? (old) vs Anton (new); Ch9 two officer lines → Lead Officer; Ch10 all 12 report blocks → Report Reader; check "Tonight." pair order; Kessler line "What we build."
 - Old project has ~10 owner in-editor text edits not in the manuscript (e.g. "We'll send signal every hour, at the top of the hour.", "And you came out?", "She glowered at him"). Owner to decide whether to port.
 - Not yet: full render, 3 takes on key passages, Marta playback 80, listening checklist.
+
+## 2026-12-19: Voices sound like different rooms (owner, via Dark King): PLAN ONLY, nothing changed
+Owner: "it sounds like it was recorded in a different space… I'm wondering how we can even out the background noise or add some music or sound to the background so that it seems like they're in the same space."
+
+**Recommendation:** clean and match the voices outside ElevenLabs with ffmpeg, then put one quiet continuous background under each scene. Try it on one minute first. 0 credits for the trial.
+
+### Measured so far
+Source: the 1 October export of the OLD project's opening chapter (already on the PC), plus the Report Reader's source recording. "Pause level" = how far the 1–6 kHz sound drops below the speech in the gaps. Bigger drop = drier. Samples are short (2–25 s per voice), and I can't hear them.
+
+| Voice | Pause level | Reads as |
+|---|---|---|
+| First Spark Narrator, Sorokina | about −60 to −75 dB | dry |
+| Fekete | about −60 to −80 dB in most pauses | dry, but nothing above 12 kHz, so a little dull |
+| Leora | −30 to −36 dB, steady through a 1-second pause | **room sound is in the voice** |
+| Report Reader (source clip, before ElevenLabs' noise removal) | −27 to −37 dB | **room or noise in the recording** |
+| Croft, Kessler | −25 to −47 dB | unclear: background wind was playing under these lines |
+| Mike, Petra, Anton, Arya, Lead Sponsor, Lead Officer | not measured | not in any file on the PC |
+
+### Every voice in Part 1
+Lines = separate speaking parts.
+| Character | Lines | Characters | Chapters | Where the voice came from | Room risk |
+|---|---|---|---|---|---|
+| Mike (narrator) | 241 | 39,329 | all | library, "clean and clear" | unknown |
+| Anton Weiss | 40 | 1,897 | One–Nine | owner's mic recording, cloned | **high** (same setup as Leora) |
+| Arya Calder | 25 | 770 | One–Nine | library (Lily Wolff, stand-in) | unknown |
+| Dr. Leora Henning | 18 | 844 | Opening, One–Six, Eight | owner's mic recording, cloned | **high, measured** |
+| Marta (Petra) | 15 | 1,012 | Opening | library | unknown |
+| Report Reader | 12 | 2,017 | Ten | friend's phone/Telegram clip, cloned | **high**, but alone in his chapter |
+| Lead Sponsor | 7 | 325 | Eight | designed | low |
+| Croft | 6 | 174 | Opening | designed | unclear |
+| Fekete | 4 | 130 | Opening | designed | low, measured |
+| Lead Officer | 4 | 89 | Eight, Nine | designed | low |
+| Sorokina | 1 | 241 | Opening | designed | low, measured |
+| Kessler | 1 | 16 | Opening | designed | unclear |
+
+### What each option can do
+- **(a) Cleaning.** Steady noise and echo in the pauses can be mostly removed. Echo underneath the words can only be reduced; pushed hard, the voice turns watery. Adding shared reverb doesn't remove a room that is already there. ElevenLabs' "Remove background audio" is in each line's Edit panel; its Voice Isolator is listed at 1,000 credits a minute and is said to handle reverb. Not tried here.
+- **(b) Voice settings.** ElevenLabs says high Similarity can copy background noise from a poor recording, and that clones copy room echo. So lower Similarity, and try Speaker Boost off, on Anton and Leora only. A changed-speed retake was free on 2026-12-19, so this is probably free too.
+- **(c) Re-clone or recast.** If Anton and Leora still sound roomy: clean the original recordings with Voice Isolator and clone them again. That fixed Cole ("that isolated voice is perfect"). The owner has to do the cloning and the consent box himself. Rendering all 45 of their paragraphs again: **5,522 credits** (a new voice is charged, as with Marta), plus about 1,000 per minute of recording cleaned. Recasting costs the same 5,522 without the cleaning.
+- **(d) Level and tone.** Match loudness and tone per voice with ffmpeg, 0 credits. The project also has a switch, "Normalize volume to meet audiobook standards" (Project settings → Advanced, off now). It evens out volume, not rooms.
+- **(e) One background per scene.** The strongest trick for "same place", and it covers leftover room noise. Opening: cold wind, already in the SFX history (3 takes, 30 s loops, 0 credits). Chapters One–Nine: a low cave and equipment hum, to be made. Chapter Ten: nearly silent, a dry office. No music under dialogue, only at openings. A new 30 s sound is about 1,200 credits by ElevenLabs' listed 40 per second; check the quote in the panel first.
+- **(f) On exported audio.** The project exports a chapter as one file or as a **Paragraphs ZIP** (one file per paragraph), MP3 or WAV. There is no per-voice export. Paragraphs with two speakers have to be split by timing, which worked on the old export. 0 credits, repeatable, and the ElevenLabs project stays untouched. Downside: the finished mix lives outside ElevenLabs, so any later line change means exporting and mixing that chapter again.
+
+### Export sizes (MP3, 192 kbps; estimates from running time)
+| What | Length | Size |
+|---|---|---|
+| Chapter Two only (the trial) | 3:46 | about 5.5 MB |
+| Opening, Two, Eight, Ten (every voice at least once) | 32:49 | about 47 MB |
+| All of Part 1 | 54:24 | about 78 MB |
+
+### Trial scene
+**Chapter Two, 0:48 to 1:50** (about a minute): Arya, Mike, Anton and Leora together, including both high-risk voices.
+1. Export Chapter Two as a Paragraphs ZIP (needs the owner's OK: a download to his PC).
+2. Measure the four voices, clean and match them, add a temporary room tone made in ffmpeg. 0 credits.
+3. Give him before and after. If Anton or Leora still sound roomy, try the Similarity change, then (c).
+
+### Order, so nothing is paid for twice
+- Settle Mike's speed first, then this trial, then render.
+- 45 paragraphs contain Anton or Leora. Leave those out of Mike's 1.10 pass until their voices are settled.
