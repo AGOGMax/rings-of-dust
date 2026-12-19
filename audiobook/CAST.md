@@ -56,7 +56,7 @@ Generation auto-started on create; ~47k characters.
 | Detected role | Voice assigned | Status |
 |---|---|---|
 | Narrator | **The First Spark Narrator** (owner mic clone) | set |
-| Marta | **Petra - Expressive, Rich and Dramatic** (`ztyYYqlYMny7nllhThgo`) | FINAL, owner 2026-12-18; not swapped in yet, pending his go. Until then: Marta Von Grutzen (German) |
+| Marta | **Petra - Expressive, Rich and Dramatic** (`ztyYYqlYMny7nllhThgo`) | FINAL, owner 2026-12-18; rendered in the new Part 1 project the same day. Stability 0.65, speed 0.95 |
 | Dr. Leora Henning | **Leora Henning** (owner mic clone) | set |
 | Anton Weiss | John Doe Intimate (auto) | **owner will record Anton; swap in-project, regenerate his lines** |
 | Arya Calder | Amara HQ (auto) | placeholder |
@@ -158,4 +158,4 @@ lands a period without leaning on it.
 ## 2026-12-18: Marta recast (FINAL)
 - Owner on the old voice: "way too grating", "way too harsh"; wants "evil but more palatable".
 - Final pick: **Petra - Expressive, Rich and Dramatic**, voice ID `ztyYYqlYMny7nllhThgo` (Voice Library; English with a hard German accent, female, middle-aged, 1x rate).
-- Replaces "Marta Von Grutzen (German)" in the new Part 1 project only, once the owner says go on the render.
+- Replaces "Marta Von Grutzen (German)" in the new Part 1 project only. Rendered 2026-12-18 on his go; the old voice is kept there as "Marta (old voice)".

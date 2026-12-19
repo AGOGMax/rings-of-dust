@@ -26,6 +26,7 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 | 2026-12-16 ~21:30 | 2,299 | 1,905 | 279,430 |
 | 2026-12-16 ~21:50 | 47,273 | 46,879 | 234,456 |
 | 2026-12-16 ~22:55 (final) | 47,273 | **46,879** | **234,456** |
+| 2026-12-18 ~21:15 (Marta recast: 1,083; not ours: 1,954) | 50,310 | 47,962 | 231,419 |
 
 ## Flags for the owner (morning)
 - Ceremony questions ("That is what you have been trying to show us.", "And inside the mine—", "You have been inside.") are Croft here; the old project had Fekete. The manuscript reads as Croft ("a man like Croft").
@@ -35,18 +36,43 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 
 ## 2026-12-18: Marta recast + port of old edits (owner, via Dark King)
 Owner: "Marta's [voice] is way too grating… We need an evil but more palatable voice for Marta." Also on the old edits: "Port them".
-**STATE: voice FINAL (Petra). Waiting on the owner's "go" to render. Cast unchanged, nothing re-rendered, 0 credits spent.**
+**STATE: DONE 2026-12-18 ~21:15 MT. Marta is Petra on all 13 paragraphs, edits #2, #3 and #9 are in. The owner needs to listen and pick takes.** Owner's go: "go, render Marta's lines with Petra".
+
+Result:
+- Credits: **1,083** for Marta (plan 1,060). Cycle used 50,310, balance **231,419**.
+- 23 over plan, cause not proven. After a render the player runs on and renders the next unrendered line by itself; that gave lines 61 and 79 an extra take. Render in order, or pause at once, next time.
+- **Not ours:** another 1,954 credits were used on the account around 21:05-21:08 MT, listed by ElevenLabs as "Text to Speech" (6 requests), not the audiobook project. Asked Dark King whose they are.
+- Takes: 3 Petra takes on the 10 key lines, 1 on the other 3 (blocks 22, 59, 77). Extra takes were free.
+- Old audio: kept. The December 16 takes are in each line's Generation History; clicking one restores the old voice too. The old voice is the spare character "Marta (old voice)".
+- How: lines were moved to a new character with Petra's voice, which keeps the old takes. Don't use ElevenLabs' "reassign voice": it warns that it clears the audio.
+- Settings: stability 0.65, speed 0.95, style 0, volume 100.
+- The narration inside blocks 66 and 70 was rendered again with the same narrator voice and settings.
+- Not checked: how it sounds. Only text, speaker, volume, takes and line lengths were checked.
+- Still to port (other characters, not in this go): edits #1, #4, #5, #6, #7, #8.
+
+Where to listen (opening chapter, "The First Spark — Part One"), best villain lines first:
+| Time | Line |
+|---|---|
+| 20:57 | "Then it stops." "Document everything until it does." |
+| 19:30 | "I don't know. I know what happened to Friedrich…" |
+| 18:50 | "Evidently." … |
+| 11:31 | Aperiat fons… (Latin) |
+| 7:22 | "You have been standing outside for forty seconds." |
+| 20:01 | "They were told what I know…" |
+| 18:31 | "It is continuous in there, not cyclic…" |
+| 18:46 | "As far as the first chamber, yes." |
+| 24:20 | "Coffee." |
+| 7:13, 7:49, 18:28, 20:55 | "Yes." / "Tonight." / "Yes." / "Yes." |
 
 **Owner's final pick (2026-12-18, via Dark King):** **Petra - Expressive, Rich and Dramatic**, voice ID `ztyYYqlYMny7nllhThgo`.
 - His words: "It's the second Petra down, the fourth one down. Petra, expressive, rich, and dramatic. That's the one we want for Marta."
 - Confirmed in the Voice Library: English, hard German accent, female, middle-aged, characters, professional voice, 1x credit rate (no surcharge), 2-year notice period. ElevenLabs lists her as verified for `eleven_multilingual_v2`, the model this project uses.
 - Not the same as "Petra - Captivating, Subtle & Warm" (`B1XJcNFgnONPp6VvKGJ6`).
-- Not yet added to My Voices.
 - Out: "Marta - Calm and Sophisticated Narrator" (`yOhXTwcNX7GiQq8AsROm`).
 
 **Render cost: 1,060 credits** for 13 paragraphs = 1,058 chars now, +2 from edit #9 (#2 and #3 don't change length). Assumes billing by whole paragraph; check ElevenLabs' own quote before generating.
 
-Ready to run on "go" (nothing below has been applied in the project yet):
+Original plan (done, see Result):
 1. Add Petra to My Voices and assign her to Marta, in the new project only. Playback Volume back to 100.
 2. Render the shortest line first ("Yes.", 6 credits). Check that the old take is still in Generation History and can be selected. If it isn't, stop and tell the owner.
 3. Apply the three edits in her lines:
@@ -140,27 +166,27 @@ Three takes: click the paragraph, then Edit panel → **Generation History**. �
 | Line | Speaker | Takes (MT) |
 |---|---|---|
 | "It is cold." | Fekete | 22:38*, 22:38, 22:30 |
-| "Yes." | Marta | 22:38*, 22:38, 22:30 |
+| "Yes." | Marta (Petra, Dec 18) | 21:14*, 21:13, 21:05 |
 | "I understood Iceland to be cold…" | Fekete | 22:39*, 22:38, 22:30 |
-| "You have been standing outside for forty seconds." | Marta | 22:39*, 22:39, 22:30 |
+| "You have been standing outside for forty seconds." | Marta (Petra, Dec 18) | 21:14*, 21:13, 21:11 |
 | "Tonight." (first) | Fekete | 22:39*, 22:39, 22:30 |
-| Aperiat fons… (Latin) | Marta | 22:38*, 22:38, 22:30 |
+| Aperiat fons… (Latin) | Marta (Petra, Dec 18) | 21:14*, 21:13, 21:11 |
 | Quaerimus: magnam… (Latin) | Sorokina | 22:39*, 22:39, 22:30 |
 | Sigilletur. Fiat manifestatio. (Latin) | Fekete | 22:39*, 22:39, 22:30 |
 | "That is what you have been trying to show us." | Croft | 22:39*, 22:39, 21:24 |
 | "And inside the mine—" | Croft | 22:39*, 22:39, 21:24 |
-| "It is continuous in there. Not cyclic…" | Marta | 22:39*, 22:39, 21:24 |
+| "It is continuous in there, not cyclic…" | Marta (Petra, Dec 18) | 21:15*, 21:11, 21:11 |
 | "You have been inside." | Croft | 22:40*, 22:40, 21:24 |
-| "As far as the first chamber. Yes." | Marta | 22:40*, 22:40, 21:25 |
+| "As far as the first chamber, yes." | Marta (Petra, Dec 18) | 21:15*, 21:14, 21:11 |
 | "And you came out." | Croft | 22:40*, 22:40, 21:25 |
-| "Evidently." … | Marta | 22:40*, 22:40, 21:25 |
+| "Evidently." … | Marta (Petra, Dec 18) | 21:15*, 21:14, 21:10 |
 | "What we build." | Kessler | 22:40*, 22:40, 22:30 (+21:25, the old Croft take) |
 | "The ones who go in first…" | Croft | 22:40*, 22:40, 21:25 |
-| "I don't know. I know what happened to Friedrich…" | Marta | 22:40*, 22:40, 22:30 |
+| "I don't know. I know what happened to Friedrich…" | Marta (Petra, Dec 18) | 21:15*, 21:14, 21:11 |
 | "Do they." | Croft | 22:41*, 22:41, 22:30 |
-| "They were told what I know…" | Marta | 22:41*, 22:41, 22:30 |
-| "Then it stops. Document everything until it does." | Marta | 22:41*, 22:41, 22:30 |
-| "Coffee." | Marta | 22:41*, 22:41, 22:30 |
+| "They were told what I know…" | Marta (Petra, Dec 18) | 21:15*, 21:14, 21:11 |
+| "Then it stops." "Document everything until it does." | Marta (Petra, Dec 18) | 21:15*, 21:11, 21:11 |
+| "Coffee." | Marta (Petra, Dec 18) | 21:15*, 21:13, 21:10 |
 
 **Three-take paragraphs. Chapter Ten report (Report Reader):**
 Classified Report · Summary · Observations · Access tunnel · Internal chambers · Basalt walls · Audio monitoring · Personnel · Conclusions · Directives · Internal Note · Notation: each has 3 takes (~22:30, ~22:42, ~22:42–22:43*).
