@@ -213,7 +213,7 @@ Owner: "The 1.1 sounds good with Mike, so let's keep the 1.1 throughout on Mike.
 | Ten | 1 | 0 | 2:51 → 2:50 |
 | **Total** | **184** | **44** (40 Anton/Leora, 4 guard) | about 54:27 → 51:34 |
 
-**⚠ Voice track muted in 8 chapters** (Opening, Two to Eight), found at the end of this run. Saved in the project. Not caused by any step I know of; left as is until the owner says. Fix: the speaker icon left of the timeline, once per chapter.
+**Voice tracks: all 11 chapters unmuted (2026-12-19).** The Opening and Two to Eight had been muted, cause unknown. Unmuted on Dark King's call (the owner is being told), confirmed after a reload; lengths and credits unchanged. **Check mute at the end of every run.** Fix: the speaker icon left of the timeline, once per chapter.
 
 **Armed Sponsor Guard ("sounds like he's on a radio")**: no effect, fade, volume change or line override on his clips, and he uses the same model as everyone. The designed voice "Lead Officer" is the likely cause. Recast waits for the owner's pick.
 | Where | Line | Whole paragraph (billed) |
