@@ -26,7 +26,7 @@ If blocked (sign-in expired, Chrome window closed, ElevenLabs error): write it u
 | 2026-12-16 ~21:30 | 2,299 | 1,905 | 279,430 |
 | 2026-12-16 ~21:50 | 47,273 | 46,879 | 234,456 |
 | 2026-12-16 ~22:55 (final) | 47,273 | **46,879** | **234,456** |
-| 2026-12-18 ~21:15 (Marta recast: 1,083; not ours: 1,954) | 50,310 | 47,962 | 231,419 |
+| 2026-12-18 ~21:15 (Marta recast: 1,083; owner's narrator auditions: 1,954) | 50,310 | 47,962 | 231,419 |
 
 ## Flags for the owner (morning)
 - Ceremony questions ("That is what you have been trying to show us.", "And inside the mine—", "You have been inside.") are Croft here; the old project had Fekete. The manuscript reads as Croft ("a man like Croft").
@@ -40,8 +40,9 @@ Owner: "Marta's [voice] is way too grating… We need an evil but more palatable
 
 Result:
 - Credits: **1,083** for Marta (plan 1,060). Cycle used 50,310, balance **231,419**.
-- 23 over plan, cause not proven. After a render the player runs on and renders the next unrendered line by itself; that gave lines 61 and 79 an extra take. Render in order, or pause at once, next time.
-- **Not ours:** another 1,954 credits were used on the account around 21:05-21:08 MT, listed by ElevenLabs as "Text to Speech" (6 requests), not the audiobook project. Asked Dark King whose they are.
+- 23 over plan, cause found: ElevenLabs bills the "say it as" spelling, not the printed word (Aperiat → ah-peh-ree-at), plus nothing for spaces at the edges. Her Latin and "cyclic" add 25 characters. Counted that way the bill matches exactly: Petra 1,012 + narration inside blocks 66 and 70 71 = 1,083.
+- Watch out: after a render the player runs on and renders the next unrendered line by itself (lines 61 and 79 got an extra take). Render in order, or pause at once.
+- **Not from the audiobook:** another 1,954 credits that evening were the owner's narrator auditions (usage page, by voice): Adam, Archie, Arkadius, Fraser, Hugh and Mike at 265 each, plus a 364-credit voice-owner fee for Arkadius.
 - Takes: 3 Petra takes on the 10 key lines, 1 on the other 3 (blocks 22, 59, 77). Extra takes were free.
 - Old audio: kept. The December 16 takes are in each line's Generation History; clicking one restores the old voice too. The old voice is the spare character "Marta (old voice)".
 - How: lines were moved to a new character with Petra's voice, which keeps the old takes. Don't use ElevenLabs' "reassign voice": it warns that it clears the audio.
@@ -120,7 +121,32 @@ Cost estimate (Multilingual v2, 1 credit/char, charged per paragraph):
 
 ## 2026-12-18: Narrator too bassy and gruff (owner, via Dark King)
 Owner: "There's too much bass in the narrator's voice, and it's a little too gruff."
-**STATE: options in front of the owner. Nothing rendered.**
+**STATE: voice FINAL (Mike). Waiting on the owner's "go" to render. Cast unchanged, nothing rendered.**
+
+**Owner's final pick (2026-12-18, via Dark King):** **Mike - Scottish Edinburgh Storyteller**, voice ID `sK9x6ZfVqNFVgOBO3gjv`.
+- His words: "after listening to more of those, we're going to go with Mike, Scottish Edinburgh storyteller."
+- Confirmed: English, Scottish, male, middle-aged, professional voice, 1x rate, no voice-owner fee, 2-year notice period, verified for `eleven_multilingual_v2`.
+- Replaces First Spark Narrator for The First Spark. Keep First Spark Narrator in the account; don't delete it.
+
+**Exact cost: 43,474 credits** (balance 231,419 → 187,945).
+| Part | Credits |
+|---|---|
+| Narration, all 11 chapters (228 paragraphs) | 39,341 |
+| Other characters' lines inside 72 of those paragraphs; re-rendered and billed with them | 4,145 |
+| Narration edits: #1 drops a sentence (−31), #5 adds "She glowered at him" (+19), #6 no change | −12 |
+| **Total** | **43,474** |
+- Marta's blocks 66 and 70 are included in the 72. Their takes get replaced, so pick takes for those two after this render.
+- Counted from the project with the billed spellings; the same method reproduces Marta's bill exactly.
+- Edits #4, #7 and #8 (Croft, Croft, Henning) have no narration in their paragraphs: +127 credits if done in the same run, 43,601 total.
+- Not re-rendered: the 40 paragraphs with no narration, including Marta's other 11 and the Report Reader's 12.
+
+On "go":
+1. Make a new narrator character with Mike's voice and move the narration to it. Don't use "reassign voice": it clears the audio. The old takes stay in each line's history, as with Marta.
+2. Apply edits #1, #5 and #6 (and #4, #7, #8 if he says yes).
+3. Render one shared paragraph first, check the old take is still selectable and the bill matches.
+4. Render the rest in order, pausing the player after each. Free extra takes on key lines last.
+
+Earlier options, for the record:
 - The project's Narrator is **First Spark Narrator** (Voice Design). Back in September it was deliberately "nudged older/gruffer/weathered" (CAST.md), which is likely where the gruffness comes from.
 - **Option 1, voice settings** (stability, similarity, style, speaker boost) on the current narrator:
   - Plan: one ~300-character narration paragraph, 3 settings → about **900 credits** for samples. Needs the owner's OK before spending.
@@ -136,12 +162,6 @@ Owner: "There's too much bass in the narrator's voice, and it's a little too gru
   - It fixes boominess, not gruffness.
   - The chapter export is one mixed file, so the cut hits every voice, not just the narrator.
   - I know of no EQ option in ElevenLabs' export.
-- **Full Part 1 cost for option 1 or 2:**
-  - Narration appears in 263 of 289 manuscript paragraphs, about 45,900 of 46,799 chars. That is about **44,000–45,000 credits** (the original "Generate all" quote was 44,443).
-  - Bundled with the Marta recast and the ported edits: adds only ~100–300, because Marta's paragraphs with narration are already counted.
-  - Bundle about **45,000**; balance 234,456 → about 189k after. Retakes of the 34 key paragraphs stay free.
-- **Order:** owner picks Marta and the narrator approach by ear → I port the edits → swap both voices → one render → 3 takes on key lines.
-
 ## Blocked
 (none)
 

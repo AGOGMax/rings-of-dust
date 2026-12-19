@@ -55,7 +55,7 @@ Generation auto-started on create; ~47k characters.
 
 | Detected role | Voice assigned | Status |
 |---|---|---|
-| Narrator | **The First Spark Narrator** (owner mic clone) | set |
+| Narrator | **Mike - Scottish Edinburgh Storyteller** (`sK9x6ZfVqNFVgOBO3gjv`) | FINAL, owner 2026-12-18; not swapped in yet, pending his go. Until then: First Spark Narrator (designed), which stays in the account |
 | Marta | **Petra - Expressive, Rich and Dramatic** (`ztyYYqlYMny7nllhThgo`) | FINAL, owner 2026-12-18; rendered in the new Part 1 project the same day. Stability 0.65, speed 0.95 |
 | Dr. Leora Henning | **Leora Henning** (owner mic clone) | set |
 | Anton Weiss | John Doe Intimate (auto) | **owner will record Anton; swap in-project, regenerate his lines** |
@@ -159,3 +159,8 @@ lands a period without leaning on it.
 - Owner on the old voice: "way too grating", "way too harsh"; wants "evil but more palatable".
 - Final pick: **Petra - Expressive, Rich and Dramatic**, voice ID `ztyYYqlYMny7nllhThgo` (Voice Library; English with a hard German accent, female, middle-aged, 1x rate).
 - Replaces "Marta Von Grutzen (German)" in the new Part 1 project only. Rendered 2026-12-18 on his go; the old voice is kept there as "Marta (old voice)".
+
+## 2026-12-18: First Spark narrator recast (FINAL)
+- Owner on First Spark Narrator: "too much bass in the narrator's voice, and it's a little too gruff."
+- Final pick: **Mike - Scottish Edinburgh Storyteller**, voice ID `sK9x6ZfVqNFVgOBO3gjv` (Voice Library; English, Scottish, male, middle-aged, 1x rate, 2-year notice).
+- For The First Spark only. Not rendered yet. Keep First Spark Narrator in the account.
