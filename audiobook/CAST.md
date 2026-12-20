@@ -164,3 +164,7 @@ lands a period without leaning on it.
 - Owner on First Spark Narrator: "too much bass in the narrator's voice, and it's a little too gruff."
 - Final pick: **Mike - Scottish Edinburgh Storyteller**, voice ID `sK9x6ZfVqNFVgOBO3gjv` (Voice Library; English, Scottish, male, middle-aged, 1x rate, 2-year notice).
 - For The First Spark only. Not rendered yet. Keep First Spark Narrator in the account.
+
+## 2026-12-19: Armed Sponsor Guard recast (owner, via Dark King)
+- Final pick: **Jacob L. - Military & Tactical Commander**, voice ID `qQ6yw8h6WDUGtFoZPHRq` (Voice Library; English, American, male, 1x rate, 2-year notice).
+- Replaces "Lead Officer" in the new Part 1 project only (character "Armed Guard Jacob", 4 lines). Keep Lead Officer in the account.

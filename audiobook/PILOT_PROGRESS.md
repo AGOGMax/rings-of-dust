@@ -189,7 +189,7 @@ Owner: "Mike's is slow. It needs to be like 1.1x if we can get it there."
 
 ## 2026-12-19: Mike at 1.10 everywhere (owner, via Dark King)
 Owner: "The 1.1 sounds good with Mike, so let's keep the 1.1 throughout on Mike." / "do the shared ones too, and the 617 is OK"
-**STATE: DONE for 224 of Mike's 228 paragraphs. Only the guard's 4 are left; they wait for the owner's voice pick.**
+**STATE: DONE. All 228 of Mike's paragraphs are at 1.10 (checked in the saved project, 241 segments).** The guard's 4 were done last, with his new voice.
 - First run: 184 paragraphs, **617 credits** ("Evidently." 243, "What we build." 46, "I don't know…" 328); the other 181 were free.
 - Second run (12:15 to 12:25): the 40 shared with Anton or Leora, **all free**. Cycle used still 94,528, balance **187,201**.
 - Checked after a reload: all 40 have Mike at 1.10, the new take selected, the other voices' settings unchanged, and the text unchanged. **Not checked: how it sounds.** Anton, Leora and some Arya lines got new readings; the old takes are in each line's history.
@@ -197,7 +197,7 @@ Owner: "The 1.1 sounds good with Mike, so let's keep the 1.1 throughout on Mike.
 - Editor quirks: changing the Speed slider by keyboard shows 1.10 but doesn't save (click the track). Saving can lag a second or two. The tick on a new take only shows after reselecting the paragraph.
 - **Out of date now:** the downloaded Chapters Two and Eight, and the Chapter Two trial clips, use the takes from before the second run.
 
-**Still waiting:** Eight 2:46, Nine 0:58, 1:04 and 1:59 (guard). Do them at 1.10 in the same render as his new voice.
+**Nothing is waiting for 1.10.** Eight is now 3:19 and Nine 2:53; the total is still 51:20.
 
 | Chapter | Before any 1.10 | Now |
 |---|---|---|
@@ -216,6 +216,21 @@ Owner: "The 1.1 sounds good with Mike, so let's keep the 1.1 throughout on Mike.
 
 **Voice tracks: all 11 chapters unmuted (2026-12-19).** The Opening and Two to Eight had been muted, cause unknown. Unmuted on Dark King's call (the owner is being told), confirmed after a reload; lengths and credits unchanged. **Check mute at the end of every run.** Fix: the speaker icon left of the timeline, once per chapter.
 
+**Guard recast to Jacob L. (2026-12-19): DONE, 549 credits.** Owner: "We should definitely use Jacob L's voice. Second one down."
+- Voice: **Jacob L. - Military & Tactical Commander**, ID `qQ6yw8h6WDUGtFoZPHRq` (Voice Library; English, American, male, 1x rate, no extra fee, 2-year notice). New character "Armed Guard Jacob", default settings.
+- Cycle used 94,528 → 95,077 (42 checked first, then 507). Balance **186,652**.
+- The old character "Armed Sponsor Guard" (Lead Officer) has no lines now but is kept. Old takes are in each line's history; every new take has a free retake.
+- After a reload: all 4 lines on Jacob L. with the new takes selected, all 11 chapters unmuted, text unchanged.
+- **Not checked: how he sounds, including whether he still sounds like a radio.** That needs the audio, and no downloads are approved yet.
+
+| Chapter | Paragraph starts | Guard speaks | Line |
+|---|---|---|---|
+| Eight | 2:45 | 2:48 | "What the hell is it doing?" |
+| Nine | 0:59 | 0:59 | "Stand away from the equipment!" |
+| Nine | 1:06 | 1:22 | "Copy it. Now." |
+| Nine | 1:58 | 2:00 | "Don't touch—" |
+
+Before the recast, for the record:
 **Armed Sponsor Guard ("sounds like he's on a radio")**: no effect, fade, volume change or line override on his clips, and he uses the same model as everyone. The designed voice "Lead Officer" is the likely cause. Recast waits for the owner's pick.
 | Where | Line | Whole paragraph (billed) |
 |---|---|---|
