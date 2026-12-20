@@ -1,5 +1,9 @@
 # Part 1 pilot: checkpoint (The First Spark, Part One)
 
+**2026-12-20: ElevenLabs work STOPPED by the owner.** Nothing deleted there; 186,652 credits left. Open ElevenLabs items (guard, Chapter Two trial, exports, room sound) are dropped.
+
+Now testing Gemini with Red Squirrel's Audiobook Studio, one narrator, Part 1 Chapter One only. It lives outside git in `C:\Users\hexti\audiobook-studio\` (settings in `book.json`, pronunciation edit in `Gemini parts\`). Tested offline; nothing recorded. Waiting for the owner's key and his yes on cost: 5 requests for a three-narrator audition, then 1 for the chapter. Stop after Chapter One.
+
 **STATUS: DONE 2026-12-16 ~22:55 MT. Ready for the owner to listen. Don't start Part 2.**
 
 Resume from here. Rules: no purchases, hard stop at ~60,000 credits used on the pilot, stop if extra takes are charged, no Part 2.
