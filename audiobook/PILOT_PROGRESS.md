@@ -4,6 +4,8 @@
 
 Now testing Gemini with Red Squirrel's Audiobook Studio, one narrator, Part 1 Chapter One only. It lives outside git in `C:\Users\hexti\audiobook-studio\` (settings in `book.json`, pronunciation edit in `Gemini parts\`). Tested offline; nothing recorded. Waiting for the owner's key and his yes on cost: 5 requests for a three-narrator audition, then 1 for the chapter. Stop after Chapter One.
 
+**2026-12-20 later:** billing turned on (Tier 1). Audition done; the owner picked A, the designed English storyteller (`voice_6glod80nxr4s`), with Weiss said "Wice" (respelled in the piece edit). Chapter One recorded (4:49) at `C:\Users\hexti\audiobook-studio\Gemini MP3\`. The Spend page showed $0.26 for 10 requests; the cap is $1. The owner says it's much better than ElevenLabs. Next idea is light ambience under the voice: only a plan and a generated sample so far (`Ambience tests\`). Nothing more is approved.
+
 **STATUS: DONE 2026-12-16 ~22:55 MT. Ready for the owner to listen. Don't start Part 2.**
 
 Resume from here. Rules: no purchases, hard stop at ~60,000 credits used on the pilot, stop if extra takes are charged, no Part 2.
