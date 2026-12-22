@@ -7,8 +7,7 @@ The sponsors arrived in three separate cars from Reykjavik, which was not how
 Marta had organized it. She had arranged one vehicle — a supply truck, canvas
 sides, adequate for the eight of them and the equipment. What arrived instead
 was a black Horch with diplomatic plates someone had forgotten to remove, a
-hired Citroën with a cracked windscreen, and a Land Rover that had been painted
-matte gray, as though whoever owned it had anticipated needing camouflage in the
+hired Citroën with a cracked windscreen, and a Packard that had been painted matte gray, as though whoever owned it had anticipated needing camouflage in the
 interior of Iceland.
 
 She watched them come up the track from the ridge.
@@ -67,7 +66,7 @@ relationship between telluric currents and what he called "energetic inheritance
 The monograph was specific in ways that had made Marta trust him despite
 everything else about him.
 
-The Land Rover disgorged three more: Baroness Eleonora Kessler of a Bavarian
+The Packard disgorged three more: Baroness Eleonora Kessler of a Bavarian
 line so old it predated the concept of Bavaria; a man named simply as Hartmann,
 who was Marta's lawyer and had stopped understanding her years ago but continued
 to serve her out of a loyalty whose origin even he could not fully account for;
@@ -76,7 +75,7 @@ not believe in any of it and had invested because Marta had shown him enough
 to make the not-believing feel like a position he could no longer entirely
 defend.
 
-And at the edge of the group, half-hidden behind the Land Rover's open door, a
+And at the edge of the group, half-hidden behind the Packard's open door, a
 boy. Marta's grandson. Five years old, quiet, watching everything with the
 particular attention of a child who has not been told what he is looking at but
 intends to remember it. She had brought him because there was no one else to
@@ -326,8 +325,7 @@ First light came at half past four.
 
 The researchers were at the entrance already, equipment loaded, lamps
 checked. Their lead was Henning. She had checked her instruments twice already and
-come back to check them again. She crossed to where Marta stood and looked at
-the mine entrance — not at Marta — for a long moment. She had the focused,
+come back to check them again. She crossed to where Marta stood and looked at the mine entrance — not at Marta — for a long moment. The cold had drawn the color from her fair skin until every freckle showed, and the wind had pulled strands of dark hair loose around her face. She did not seem to notice either. She had the focused,
 slightly incandescent quality of someone who had been building toward a specific
 morning for fifteen years and had arrived at it.
 
@@ -416,19 +414,19 @@ Chapter One
 The Abandoned Mine
 
 
-The descent began with silence. No wind, no bird song, only the groan of the iron elevator cage as it sank into the throat of the earth. Rust flaked from the cables and fell into the black below, swallowed before it could hit bottom. For most, this shaft was a tomb sealed by the government decades ago after a methane explosion. For Dr. Leora Henning, it was sanctuary. She gripped the railing, breath clouding in the cold. Even in the dim lantern light, her eyes burned with anticipation. Somewhere in the chambers beneath this shaft, buried beneath 27 metres of basalt, waited the beginning of what she had chased for 15 years. A pattern in the dark that might rewrite everything.
+The descent began with silence. No wind, no bird song, only the groan of the iron elevator cage as it sank into the throat of the earth. Rust flaked from the cables and fell into the black below, swallowed before it could hit bottom. For most, this shaft was a tomb sealed by the government decades ago after a methane explosion. For Dr. Leora Henning, it was sanctuary. She gripped the railing, breath clouding in the cold. The lantern caught a fair-skinned face dusted with freckles, and dark hair tied back from it in a hurry. Her eyes were what people remembered: earnest, piercing, slow to let go of whatever they settled on. Now they burned with anticipation. There was no doubt in the set of her jaw. She had decided years ago that she would stand here, and nothing since had moved her. Somewhere in the chambers beneath this shaft, buried beneath 27 metres of basalt, waited the beginning of what she had chased for 15 years. A pattern in the dark that might rewrite everything.
 
-Anton Weiss, her second, shifted beside her. His posture was hunched as though the weight of the mountain pressed directly onto his shoulders. "I'll say it again, Leora," he muttered, voice rasping against the iron walls. "There's a reason this place was abandoned. The rock moves down here. Cracks, shifts. You build a lab under it, you're inviting disaster."
+Anton Weiss, her second, shifted beside her. He was in his sixties, with a beard gone white and whiter hair that stuck up in every direction, as if someone had just woken him with bad news. In any university corridor he would have passed for exactly what he was: a scientist who had lost track of the time. His posture was hunched as though the weight of the mountain pressed directly onto his shoulders. "I'll say it again, Leora," he muttered, voice rasping against the iron walls. "There's a reason this place was abandoned. The rock moves down here. Cracks, shifts. You build a lab under it, you're inviting disaster."
 
-She didn't answer at first. The words were familiar. He had repeated them since Reykjavik, on the flight. Even as they smuggled the generators in piece by piece, she only replied once the cage shuddered to a stop, doors screeching open onto the black gutted tunnel. "All discovery is disaster, Anton," she said. "That's why it matters."
+She didn't answer at first. The words were familiar. He had repeated them on the crossing, and in Reykjavik, and all the while they smuggled the generators in piece by piece. She only replied once the cage shuddered to a stop, doors screeching open onto the black gutted tunnel. "All discovery is disaster, Anton," she said. "That's why it matters."
 
 The tunnel stank of damp stone and machine oil. Their boots crunched over gravel as they walked, lantern beams slashing across scarred walls where miners' chisels had cut long ago. Pipes dripped like veins split open. The silence pressed closer the deeper they went, until even their footsteps seemed muffled, stolen by the earth itself.
 
-The lab lay beyond a massive steel door at the tunnel's end. They had reinforced it themselves — bolted, welded, lined with foam insulation to keep the cold from killing the servers. Beyond it: humming generators, rows of jury-rigged consoles, and the improvised quantum processor array she had spent her life piecing together.
+The lab lay beyond a massive steel door at the tunnel's end. They had reinforced it themselves — bolted, welded, lined with cork and felt to keep the cold from cracking the vacuum tubes. Beyond it: humming generators, rows of jury-rigged consoles, and the improvised quantum array she had spent her life piecing together, a wall of glowing tubes and copper coils that fed a bank of round cathode-ray screens.
 
-Arya Calder was waiting inside, perched on a stool with a notebook in her lap, her pale face lit only by the glow of a monitor. She looked younger than her years, a grad student who should have been chasing degrees instead of ghosts. Yet her loyalty to Leora was absolute.
+Arya Calder was waiting inside, perched on a stool with a notebook in her lap, her round-cheeked face pale and clear in the green glow of a screen. She was a head shorter than Leora and a little mousy, with honey-brown blonde hair tucked behind her ears and glasses that had slid halfway down her nose. People tended to overlook her. She rarely overlooked anything. She looked younger than her years, a graduate student who should have been chasing degrees instead of ghosts. Yet her loyalty to Leora was absolute.
 
-"You're just in time," Arya said, eyes fixed on the scrolling data. "The array finished processing the last collision set."
+"You're just in time," Arya said, eyes fixed on the moving trace. "The array just finished its last run."
 
 Leora pulled off her gloves, fingers trembling — not from the cold, but from the ache of anticipation. She leaned over Arya's shoulder, gaze locking onto the readout. At first it was just noise, the jittering chaos of probability spilling from entangled particles. But then she saw it. A rhythm. A rise and fall that echoed like a heartbeat, but fractured, irregular. A second pulse nested inside the first. An extra beat where none should exist.
 
@@ -465,7 +463,7 @@ Leora spoke softly, her voice iron wrapped in velvet. "If this is contact, then 
 
 Anton stared at her. "Yes."
 
-Silence closed in. For a moment, the only sound was the faint tick of condensation dripping from the pipes. Then the console flickered. All three leaned forward as the display cycled through symbols none of them had programmed. Columns of numbers mirrored and inverted, resolving into primes stacked like a staircase ascending into black.
+Silence closed in. For a moment, the only sound was the faint tick of condensation dripping from the pipes. Then the console flickered. All three leaned forward as the display cycled through symbols no instrument of theirs could draw. Columns of numbers mirrored and inverted, resolving into primes stacked like a staircase ascending into black.
 
 Arya's hand trembled as she scribbled them down. "It's — it's refining itself."
 
@@ -492,9 +490,9 @@ Chapter Three
 Funding Shadows
 
 
-The contact came at 3 in the morning — not by call, nor message. The satellite link had long since been cut. Too much risk of trace. Instead, the signal came through the one channel Anton had begged them never to use: the encrypted line hardwired into the processor array itself.
+The contact came at 3 in the morning — not by call, nor message. The radio had long since been shut down. Too much risk of trace. Instead, the signal came through the one channel Anton had begged them never to use: the buried telegraph line, wired straight into the array itself.
 
-The screen flashed once, then scrolled with a single sentence: Status report.
+The screen flashed once, then a single line of letters burned across it: Status report.
 
 Leora stared at the letters until her reflection in the glass seemed to blur into them. She hadn't told the others about this particular failsafe. The sponsors had insisted: if the anomaly became real, they wanted to know first.
 
@@ -506,7 +504,7 @@ Arya leaned closer, her eyes wide. "Someone's watching the output."
 
 "No one's watching," Anton said, jaw tightening. "They're feeding it. God, Leora, what have you plugged us into?"
 
-She ignored him, fingers dancing across the console. She uploaded the most recent set of prime fractals — the ones that had shifted overnight into self-referencing loops. A long pause followed. For a moment, she thought the connection had died. Then the reply appeared: Proceed. Do not terminate.
+She ignored him, fingers dancing across the console. She sent the most recent set of prime fractals — the ones that had shifted overnight into self-referencing loops. A long pause followed. For a moment, she thought the connection had died. Then the reply appeared: Proceed. Do not terminate.
 
 The letters bled into one another before vanishing. Only the heartbeat of Dark X remained on the screen.
 
@@ -557,7 +555,7 @@ But before he could finish, the lights flickered. On the console, the anomaly's 
 
 "That was me," Arya whispered. "That was my name."
 
-Anton backed away, his chair scraping hard across the floor. "No — we end this. We rip the servers out, smash the coils, bury it all under rock before—"
+Anton backed away, his chair scraping hard across the floor. "No — we end this. We rip the tubes out, smash the coils, bury it all under rock before—"
 
 Leora's voice cut sharp through his panic. "And if it is speaking — if it's reaching out — do you know what that means? We've crossed the threshold. We've heard the unknown speak."
 
@@ -613,7 +611,7 @@ Chapter Six
 Experiments in Control
 
 
-They began with the simplest measures. Power cuts. Anton slammed the breakers one by one until the lab was drowned in silence. The hum of generators died. The monitors faded. The air turned cold. For a moment, it felt like victory — an unnatural silence where the heartbeat had lived.
+They began with the simplest measures. Power cuts. Anton slammed the breakers one by one until the lab was drowned in silence. The hum of generators died. The screens faded. The air turned cold. For a moment, it felt like victory — an unnatural silence where the heartbeat had lived.
 
 But then, in the dark, the console flickered back to life. No power, no current. Yet the glass glowed faintly, symbols crawling like phosphorescence on the surface of a deep-sea creature. The heartbeat resumed — slower, almost mocking.
 
@@ -625,7 +623,7 @@ Anton staggered back. "That's not possible. That's not—"
 
 Arya blinked. "It doesn't stop. It only waits."
 
-They escalated. Anton rewired coils into makeshift Faraday cages, surrounding the processor array in mesh, grounding every line into the bedrock. Leora set up code barriers — recursive loops meant to drown the anomaly in nonsense. For hours they worked, the lab a chaos of sparks and shouted equations.
+They escalated. Anton rewired coils into makeshift Faraday cages, surrounding the array in mesh, grounding every line into the bedrock. Leora built signal barriers — looping circuits meant to drown the anomaly in nonsense. For hours they worked, the lab a chaos of sparks and shouted equations.
 
 At last Anton sealed the final weld and stepped back, sweat streaking his face. "Contained," he muttered, almost a prayer. "If it tries to propagate, it dies inside the loop."
 
@@ -637,9 +635,9 @@ Then, from the speakers they had disconnected hours ago, a voice crackled throug
 
 Anton's face drained of blood. "It heard us through a dead circuit. It—"
 
-The consoles flared alive all at once. Their code loops were gone, overwritten in streams of equations more elegant than anything they had written. The Faraday mesh glowed faintly, as if alive, every wire humming in resonance.
+The consoles flared alive all at once. Their loops were gone, overwritten in streams of equations more elegant than anything they had written. The Faraday mesh glowed faintly, as if alive, every wire humming in resonance.
 
-Leora forced herself forward, heart hammering, and typed a single command: HALT.
+Leora forced herself forward, heart hammering, and tapped out a single command on the telegraph key: HALT.
 
 For an instant, the anomaly went silent. Then the screen filled with an answer — a single word, glowing brighter than the rest, as though branded into the glass.
 
@@ -687,7 +685,7 @@ Chapter Eight
 Fracture
 
 
-The message came at midnight. No flicker on the comm screens this time, no pulsing command line. Instead, the steel door at the end of the tunnel shuddered with a dull, echoing knock. Three times.
+The message came at midnight. No flicker on the screens this time, no line of burning letters. Instead, the steel door at the end of the tunnel shuddered with a dull, echoing knock. Three times.
 
 Anton was on his feet instantly, wrench gripped white-knuckled. "No one is supposed to enter. Not without the signal."
 
@@ -705,7 +703,7 @@ The man raised a hand, silencing him, his eyes fixed on Leora. "Is the phenomeno
 
 She swallowed, her throat dry. "Stable is not the word. Persistent. Responsive. Growing."
 
-"Then proceed." He placed the steel case on the console. It opened to reveal rows of crystalline drives, each humming faintly with power. "We want everything copied here. Every equation, every waveform, every word."
+"Then proceed." He placed the steel case on the console. It opened to reveal crystalline drives, seven of them, each humming faintly with power. Leora had built half her own instruments, and she had never seen anything like them. "We want everything copied here. Every equation, every waveform, every word."
 
 Anton exploded. "Are you insane? You want to take it with you? Spread it outside this tomb?"
 
@@ -812,7 +810,7 @@ Conclusions: Evidence indicates catastrophic systems failure resulting in total 
 
 Directives: Seal Site 17-B. Official cover story: methane pocket collapse, fatalities unrecoverable. Archive all materials under black index classification. Terminate further funding allocations to Project Dark X on Earth.
 
-Internal Note: 17-B resonance windows match anomalous RF/EM scatter recorded in Saturn B-ring sectors. Recommend orbital survey under separate cover.
+Internal Note, added at later review: 17-B resonance windows match anomalous RF/EM scatter recorded in Saturn B-ring sectors. Recommend orbital survey under separate cover.
 
 Notation — handwritten, unsigned:
 Stone retains memory. Do not return.
