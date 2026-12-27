@@ -161,7 +161,7 @@ Lines = separate speaking parts.
 
 ## 2026-12-19: Room sound measured on the new renders, and the Chapter Two trial
 **This replaces the measurements in the plan above.** Owner OK'd the download ("OK to download the audiobook files"): Opening, Two, Eight, Ten as Paragraphs ZIPs, 44 MB, 0 credits. A Paragraphs ZIP includes the voices even when the chapter's track is muted.
-- Audio is outside the repo, not committed: `C:\Users\hexti\rings-of-dust-audio\` (scripts in `scripts\`).
+- Audio is outside the repo, not committed: `H:\AGproject\Rings of Dust\` (scripts in `ElevenLabs version\Scripts (Dec 2026)\`).
 - **Correction: Leora is clean.** The room sound reported earlier came from the old project's export, which probably had background sound under her lines. Anton is mostly clean too. Nothing measured here supports re-cloning or recasting either of them.
 
 **What makes it sound like different rooms**

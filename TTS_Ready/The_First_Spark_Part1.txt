@@ -1,6 +1,6 @@
 ﻿THE FIRST SPARK
 Part One: Von Grutzen & The Coal Mine
-Iceland, 1938
+Chapter Zero: Iceland, 1938
 
 
 The sponsors arrived in three separate cars from Reykjavik, which was not how
@@ -477,7 +477,7 @@ The words should have chilled her, but Leora felt only a feverish hunger rise in
 
 "Dark X," Leora repeated, the syllables heavy in the stale air. "The unknown frequency. The black axis. The beating heart in the dark."
 
-The generators rumbled, lights flickering as though in acknowledgement. The name had been spoken, and in that moment, the lab no longer belonged entirely to them. Anton swore under his breath and turned away, muttering about containment protocols. But Arya kept staring at the screen, lips moving soundlessly — numbers, Leora realized, though she could not hear them.
+The generators rumbled, lights flickering as though in acknowledgement. The name had been spoken, and in that moment, the lab no longer belonged entirely to them. "Shit," Anton breathed. He turned away, muttering about containment protocols. But Arya kept staring at the screen, lips moving soundlessly — numbers, Leora realized, though she could not hear them.
 
 As the hours dragged on, the heartbeat of Dark X grew clearer, stronger, more insistent. And deep within the mine, unseen by human eyes, a hairline crack spread along the basalt wall, glowing faintly with a shimmer that should not have been possible in dead stone.
 
@@ -664,9 +664,9 @@ Leora noticed it while pacing the length of the lab in the small hours, trying t
 
 But the next day, Arya stopped mid-sentence during breakfast, spoon hanging from her fingers. She turned her head toward the wall, her gaze fixed, lips parting in a faint smile. "You see it, too," she whispered.
 
-Anton swore and slammed his mug down, coffee splashing across the table. "Stop this. It's pareidolia, nothing more. Cracks and mineral lines, that's all."
+"God damn it!" Anton slammed his mug down, coffee splashing across the table. "Stop this. It's pareidolia, nothing more. Cracks and mineral lines, that's all."
 
-Yet that night, he caught himself staring at the same wall for too long. The lantern light rippled strangely across the surface, like water shifting beneath a frozen lake. He blinked hard, but the shimmer didn't fade. When he leaned closer, he swore he saw something etched into the rock — faint traceries of geometry that seemed to crawl away as soon as he tried to focus on them.
+Yet that night, he caught himself staring at the same wall for too long. The lantern light rippled strangely across the surface, like water shifting beneath a frozen lake. He blinked hard, but the shimmer didn't fade. When he leaned closer, he was certain he saw something etched into the rock — faint traceries of geometry that seemed to crawl away as soon as he tried to focus on them.
 
 The walls began to hum. Not audibly, not to the ear, but through the body — an almost subsonic resonance that made their teeth ache, their dreams blur. Leora found new symbols scratched into her notebook margins in the morning, though she had no memory of drawing them. Anton began to wake with nosebleeds, his pillow streaked with rust-dark stains. And Arya — Arya began to linger by the walls as though they were whispering secrets only she could hear. Her hands traced the stone like a lover's cheek, her face tilted, listening.
 
@@ -717,7 +717,7 @@ But the sponsors didn't hear — or didn't care. They only stared at the glowing
 
 And then the hum changed. The screens flared brighter than they ever had before, symbols cascading faster than any human eye could follow. The crystalline drives in the case pulsed in unison, as though feeding, sinking, alive.
 
-The armed man swore under his breath, stepping back. "What the hell is it doing?"
+The armed man backed away until his shoulders met the steel door. "What the hell is it doing?"
 
 Arya smiled faintly, eyes shining in the dark. "Listening."
 
@@ -754,7 +754,7 @@ But before she could move, the console flickered. Words sprawled across the glas
 
 You cannot take what is already inside.
 
-The soldiers froze. One cursed under his breath. Another raised his weapon as if he could shoot the words themselves.
+The soldiers froze. One crossed himself with a gloved hand. Another raised his weapon as if he could shoot the words themselves.
 
 The hum deepened. The walls began to glow — lines of light spreading in a lattice, a geometry that had not been there before, carving itself through stone like veins of fire. Arya stepped forward, her face lit from below, serene as if walking into a cathedral. "It's awake," she whispered.
 

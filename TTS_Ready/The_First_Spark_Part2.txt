@@ -16,6 +16,8 @@ The survey team descended on the third day, not the second. A twelve-hour delay 
 
 The mine had changed. Not dramatically — the shaft still held, the tunnel still ran its expected length, the steel door still sat warped in its frame. But every member of the survey team noted it in their field logs before the official report scrubbed the observation: the air inside was different. Not temperature. Not particulates. One technician, a geologist named Mira Sandvik who had worked mines her entire career, wrote in her personal notebook that evening: the mine has already forgotten them. Not sad, not quiet. Just cleared. Like a room that has been cleaned.
 
+The official report would say the tunnel had collapsed and the chambers were empty. Neither was true.
+
 The chamber beyond the warped door contained none of the expected wreckage. No overturned equipment, no personal effects, no biological trace. The improvised consoles had been reduced to slag — not burned, but compressed, folded in on themselves at the base as though tremendous pressure had been applied from directly above. The generator housings were similarly deformed. The Faraday mesh was gone entirely, not torn away but dissolved, its copper fibers reduced to a fine residue along the basalt floor that glinted faintly in their lamp beams.
 
 On the central table — standing, undamaged, in exactly the position they had been placed — were the crystalline drives.
@@ -43,7 +45,7 @@ Status: Partially loaded. Data present on Drives 1, 2, and 4. Drives 3, 5, 6, 7 
 
 The engineering review was never scheduled.
 
-The drives sat in their case in climate-controlled darkness for nineteen years.
+The drives sat in their case in climate-controlled darkness for twenty-three years.
 
 The internal note appended to the classified report — the one recommending an orbital survey of the Saturn B-ring sectors — was forwarded through four layers of Directorate bureaucracy before reaching someone with both the authority and the inclination to act on it. That someone authorized a survey mission under a cover designation that read, to all external parties, as a routine atmospheric telemetry sweep.
 

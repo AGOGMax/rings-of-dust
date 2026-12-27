@@ -353,3 +353,12 @@ Three takes: click the paragraph, then Edit panel → **Generation History**. �
 Classified Report · Summary · Observations · Access tunnel · Internal chambers · Basalt walls · Audio monitoring · Personnel · Conclusions · Directives · Internal Note · Notation: each has 3 takes (~22:30, ~22:42, ~22:42–22:43*).
 
 **Accent check:** Croft (Hungarian), Fekete, Marta (German), Kessler, Sorokina (Russian), Report Reader. Judge by ear in the takes above; I can't hear audio.
+
+## 2026-12-27: The First Spark on Gemini, one narrator
+- **Part 1 (Chapters 0 to 10):** public on YouTube, playlist "Rings of Dust audiobook".
+- **Part 2 (Chapters 11 to 16):** recorded and mixed with a cold, documentary mood (owner ruling 2026-12-27; Part 1 keeps its suspense). Waiting for the owner to listen.
+- **Part 3 (interlude "The Watch" and Chapters 17 to 21):** recorded, mix in progress.
+- **Say it:** Verguld = "ver-GOLD", Vergulden = "ver-GOLD-en" (owner 2026-12-27). Spell them Vergold and Vergolden for the narrator only; the book keeps Verguld.
+- **Text:** 20 date and continuity fixes in Parts 2 and 3 and novel Chapter 9, plus the Lore Bible timeline to match (Wilhelm finds the drives in 1961 at 28, Klaus born 1964, route starts 1987).
+- **Swearing:** the book says the actual word, never "he swore" (owner ruling).
+- **Recordings stay out of the repo.** Working files live in the Audiobook Studio and on the owner's H drive.
