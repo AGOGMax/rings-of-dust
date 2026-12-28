@@ -28,15 +28,15 @@ grasps the true cost of curiosity and ambition.
 
 Stephen Conrad sits in room 1122 with a glass of water he hasn't drunk and
 a six-dollar Enterprise keychain that holds everything. The Portland lab
-flashback: eighteen months in a converted storage room with Tomás, a tilting
-lamp, and three extension cords — they built Gracie, named her after his
+flashback: eighteen months in a converted storage room with a tilting
+lamp, and three extension cords — he built Gracie, named her after his
 mother, taught her to tell when a person was genuinely present versus
 performing presence. Then Alpha came. Conrad sat in his car in the parking
 garage for twenty minutes and understood: someone was going to build this
 whether he did or not. The question was whether the person who built it
 would also build a way out. He built iRIS line by line, hating every line
 of it. The counter-program came at 2AM on a Tuesday — a lock hidden inside
-the floor that Harlow's engineers signed off on without understanding. He
+the floor that Alpha's engineers signed off on without understanding. He
 sealed the compound in the Enterprise's hollow base and carried it out in a
 jacket pocket on a Wednesday morning. Four hours before the conference, he
 sits with the keychain and waits for the knock. Downstairs: Emily and Sharon

@@ -93,8 +93,7 @@ century asserted itself in glass and exposed steel. The building's ground floor
 lobby was the size of a small airport terminal, and it had been designed to
 produce the same sensations: the ceilings were high enough to make you aware of
 your own dimensions. The floor was polished stone that reflected the overhead
-lighting in long pale columns. Every surface was clean in a way that suggested
-staff had been specifically tasked with the maintenance of cleanliness, which is
+lighting in long pale columns. Every surface was so clean it suggested staff had been specifically tasked with the maintenance of cleanliness, which is
 different from surfaces that are simply clean. The air was cooled to a
 temperature that had been decided in a meeting. It smelled like nothing, which
 was its own kind of smell — the absence of everything a city puts in the air,
@@ -345,7 +344,7 @@ Nobody has ever just watched."
 
 ---
 
-The anomaly records were now legible to him in a way they hadn't been twenty
+The anomaly records were now legible to him, as they hadn't been twenty
 minutes ago.
 
 The batch logs used a status field he had initially skimmed past — not a flag
