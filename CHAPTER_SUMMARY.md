@@ -37,15 +37,15 @@ whether he did or not. The question was whether the person who built it
 would also build a way out. He built iRIS line by line, hating every line
 of it. The counter-program came at 2AM on a Tuesday — a lock hidden inside
 the floor that Alpha's engineers signed off on without understanding. He
-sealed the compound in the Enterprise's hollow base and carried it out in a
+picked Cole to carry it because of the Lynx: Cole cut through a hull with a
+plasma torch and dragged Conrad and two other researchers out with seventeen
+seconds to spare. He sealed the compound in the Enterprise's hollow base and carried it out in a
 jacket pocket on a Wednesday morning. Four hours before the conference, he
 sits with the keychain and waits for the knock. Downstairs: Emily and Sharon
 run the elevator scam on Greenbaum — the circulatory dysfunction con, the
 lollipop as the doors close. They reach room 1122. Conrad's hands are
 shaking. He clasps Emily's hands around the figurine: "Into his hands. He
-has to hold it." He tells them about the Lynx — Cole cut through a hull
-with a plasma torch and dragged three researchers out with seventeen seconds
-to spare. "Tell him I'm sorry. He won't understand what that means yet. He
+has to hold it." "Tell him I'm sorry. He won't understand what that means yet. He
 will." Emily notices a dark graphite mark on her palm — pressed into the
 lines of her skin, doesn't smear, doesn't come off. Sharon's hands are
 clean — she never touched the figurine. Emily closes her fist around
