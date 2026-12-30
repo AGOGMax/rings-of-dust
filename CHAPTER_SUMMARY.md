@@ -80,7 +80,7 @@ else started.
 The A-frame cabin in Sequoia, dawn to dusk. Cole splits the last log round in
 the crisp morning air, scanning the treeline out of old habit. Ricardo arrives:
 "Coley Coley no-bowley" — his years-long greeting, philosophical more than
-playful. Ricardo and Bitboy watching Fight Club on the couch — the chemical burn
+playful. Ricardo watching Fight Club over a sleeping Bitboy — the chemical burn
 scene, same movie every time. Ricardo's devotion to The Big Lebowski as
 philosophical text: The Dude abides, cited like scripture. By evening: Emily,
 Sharon, Bitboy — bags loaded into the black SUV. The data drive decrypted at the
