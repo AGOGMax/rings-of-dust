@@ -553,6 +553,12 @@ The murder: Vance goes directly to Marcus's office at Alpha Corp HQ. Night. The 
 In the story: Appears at the Golden Dawn mission briefing — processes Cole and Ricardo in. Charming, casual, competent, a little loose. The kind of man you like before you understand why. He is funny when he is scared. He is funniest when he is in the most trouble. There is one moment — one question he asks that he should not ask, or one pause before he agrees to something — where his doubt surfaces. Not a speech. Taylor notices. Files it. Before the black site, Vance is a man who has made a decision and is at peace with the cost of it. Just someone who finally knows what he is doing and why. The dry wit is the armor. Marcus kills him while he still has the armor on.
 Function: Vance is the proof that Alpha Corp's grip could have been broken — by someone with enough spine, at the right moment. He died for it. Taylor saw what that looked like and chose the other direction, on purpose. His death is the moral center of the arc.
 
+Charles Conrad (added 2027-01-01, owner)
+Role: The colony's detractor. One of the original eleven survivors, and the only one who left. Stephen Conrad's great-grandfather.
+Backstory: Near seventy when they launched in 1985, older than Elsa. He built her magnets. His wife, Ruth, died in the first winter and his youngest son, Daniel, a month after. An older son had stayed on Earth; Stephen descends from him. He watched Elsa give away the only cell they had, and when the gold came back it didn't change his mind: she had bet his family on a feeling and won by accident. He left on the first supply hauler.
+What he sold: Half the process, to Klaus Verguld's cover company, Verde Sanitation. He knew the magnets, the salt, the lithium and the alkali: how to make crystals. He never saw the second half, because Elsa always carried the cells out to the dark face alone. That is why Alpha can make Darker Matter crystals and cannot make a FuelCell that charges itself. His notebook page in Alpha's files is signed C.C.
+Why it matters: It is part of why Stephen built the way out into iRIS. One Conrad had already opened a door for these people.
+
 Dr. Stephen Conrad
 Status: Disappeared. Possibly dead. Alpha Corp took him — likely to continue the IRiS work under duress.
 Role: Brilliant scientist, deliberate Collective funder, built the counter-program. The Vegas conference was his last public appearance.
@@ -598,6 +604,8 @@ Voice: Analytical, minimal.
 Red and Squirrel
 Role: Collective Special Agents. Ray's (Max Vision's) handlers in Panama.
 Voice: Practical, brisk, kind. Red is jokier, Squirrel is sharper.
+Physical (owner's pick 2027-01-01): Red is a woman in her early thirties, copper hair cut short at the sides, freckles, a thin white scar through her left eyebrow, a runner's build. Squirrel is a man in his mid-thirties, compact, thick through the shoulders, short dark beard, hands never still; he caches things.
+The bond: Foster siblings. Raised in the same Federation group home from the age of nine. No blood, no romance, closer than both. Every scene shows it; no scene says what it is until Ch18.
 Function: When Alpha Corp fires Ray and takes his FuelCell technology, Red and Squirrel are the reason he survives it. They come to his door 72 hours before Alpha sends someone to silence him. They extract him, build his cover identity as Mikov Forsinko, and get him physically inside Alpha's Panama facility. Ray feeds them intelligence — flywheel data, batch destruction logs, suppressed patents. After Panama, they facilitate the introduction between Ray and Jill — cross-referencing her colony notebooks with Ray's Panama findings, then arranging for the two of them to meet before Ray goes up to Station Libre.
 Collective rank: Technicians (Tier 3 — wrench patch) when they first extract Ray and run him through Panama. Promoted to Special Agents (Tier 4 — sunglasses patch, gold) by the time of the Sharon/Emily crystal transfer. Their rise through the ranks is a direct result of what they built with Ray over those years.
 
@@ -661,7 +669,7 @@ Notebooks: Contain three things. First: Elsa's own science — 369 documented te
 
 Void-Walkers (colony faction)
 What they are: Tyler Durden's faction. Eleven members at the time Jill visits. They sacrifice FuelCells into the void — carry them down the east tunnel until they begin to float, then release them into the void. This ritual is Elsa Klein's. She performed it first with handmade cells from the asteroid's own Dark X mine. Tyler revived it with commercial FuelCells after the mine ran dry. The object changed. The practice did not.
-The return: Every 11 days, a gold asteroid appears. Twenty-three meters across on average. Same vector as all previous ones. Tyler has tracked it for six years. The pattern does not vary. Elsa documented it from the first return — it has never missed.
+The return: Every 11 days, a gold asteroid appears. Twenty-two meters across on average. Same vector as all previous ones. Tyler has tracked it for six years. The pattern does not vary. Elsa documented it from the first return — it has never missed.
 What the colony does with the gold: The operating costs are covered first — raw materials, Dark X access, equipment, transport, food. What funds the Collective comes next. Both are modest draws on a surplus that has been growing for decades. The colony lives simply by conviction, not by necessity. What nobody outside the colony's inner circle knows — what Jill does not know until she inherits everything — is that the vast majority of the gold has never left the asteroid. There is a second tunnel. Not the east tunnel where the sacrifices happen. A different passage, sealed, running deeper into the moon's interior. The colony sealed it generations ago and never discussed it. The moon was registered by the Federation as desolate and commercially worthless. That assessment has never been corrected. What Jill finds when she finally opens that tunnel is the accumulated gold of decades of asteroid returns — most of the moon's interior, it turns out, is not desolate at all. The colony has been quietly filling it. The wealth is so far beyond what anyone imagined that it takes Jill a full day standing in the passage before she understands the number. The sacrifice branch of the family now has more than the accumulation branch ever dreamed of — arrived at by giving everything away.
 Why they fund the Collective: This is not ideology. It is survival. The colony knows exactly what Alpha Corp's monopoly on Dark X and Darker Matter crystals means for them: if Alpha controls all of it, the sacrifice ends. The religion ends. You cannot give to the void what you cannot obtain. Funding the Collective is the colony's most practical act of self-preservation. They are not activists. They are protecting their ability to walk down that tunnel.
 The Loyalist friction: Petra's faction and Tyler's Void-Walkers share the colony, share the tracking room, and watch the same screen on Day 11. They disagree on the meaning. They watch together anyway.
@@ -820,6 +828,14 @@ File — Contents
 The_First_Spark_Part1.txt — Part 1 — Von Grutzen & The Coal Mine: Opens with Marta Von Grutzen's ritual (Iceland, 1938). She feels the coal mine's direction. Three months later she sends Dr. Leora Henning in. All personnel disappear. Government seals Site 17-B: "Stone retains memory. Do not return."
 The_First_Spark_Part2.txt — Part 2 — The Accessor: Survey team finds the crystalline drives. Wilhelm's arc.
 The_First_Spark_Part3.txt — Part 3 — Klaus in America: Opens with the Interlude — Wilhelm gives Klaus the pocket watch on his 20th birthday; Von Grutzen explained; accumulation vs. sacrifice as two expressions of the same conviction. Then Klaus on freighter to Long Beach. Culver City. Kitchen table with young Marcus. Villain-origin canon.
+
+Three Seasons (owner, 2027-01-01)
+
+The book is three seasons, like the game. Season One: Ch1-9, four threads that look unrelated. Season Two: Ch10-19, the threads brush past each other and the reader sees it before the characters do. Season Three: Ch20-28 and the epilogues, everything lands on the same moment.
+
+The Process (owner, 2027-01-01) - one process, used everywhere
+
+Dark X + salt + lithium + an alkali, held together by a magnetic pull, becomes Darker Matter crystal. The crystal holds for eleven days, then falls back to plasma. Sealed in a casing under negative pressure, in deep cold, the crystals become a FuelCell. The asteroid does this naturally: the sun side is the pull, the dark side is the cold, and the seams carry the salt, lithium and alkali. Alpha knows the first half only.
 
 Canonical Timeline
 

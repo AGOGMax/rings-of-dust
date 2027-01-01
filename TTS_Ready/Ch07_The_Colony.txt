@@ -76,7 +76,7 @@ She waited.
 
 "I've handled Darker Matter cells for six years."
 
-"Handling them is not the same thing." He looked at her. "When Elsa started, there were no Darker Matter cells to handle. No process to read, no industry, no laboratory that had ever made one — the world still ran on the old fuels. She didn't learn this from anyone. She came out here with a set of old teachings and a theory about the material, and she found out what Dark X was, and what it would do, and how to make it hold — alone, at cave-scale, years before anyone in a clean lab on Earth stumbled onto a piece of what she already knew."
+"Handling them is not the same thing." He looked at her. "When Elsa started, there were no Darker Matter cells to handle. No process to read, no industry, no laboratory that had ever made one — the world still ran on the old fuels. She didn't learn this from anyone. She learned it from the rock." He looked at the wall. "This asteroid is a battery. The sun side pulls, hard. The dark side is cold enough to stop anything moving. And running through it, seams of salt and lithium and alkali. When the vein was full, the Dark X crept into those seams every cycle and came out as crystal. Eleven days later it crumbled back to plasma. Elsa watched that happen for a year before she touched any of it. Then she copied it in a jar. And then she did the one thing the rock had never done. She sealed the crystals in a cell, and put the cell out in the dark."
 
 "How long."
 
@@ -172,7 +172,7 @@ The plasma leaned toward the jar. A tendril separated from the mass — slowly, 
 
 She held very still.
 
-More came. Small amounts, the Dark X parceling itself out in portions that felt considered. When enough had gathered she placed the salt in with it — the plasma moved toward the salt immediately, settling into the mineral structure. She sealed the jar. Tyler activated the magnets.
+More came. Small amounts, the Dark X parceling itself out in portions that felt considered. When enough had gathered she measured in the salt from the eastern seam, then a pinch of the gray lithium dust from the tin beside it. The plasma moved toward them at once. She sealed the jar. Tyler activated the magnets, and the room seemed to lean, very slightly, toward the sun side of the rock.
 
 The field came on and the plasma threaded deeper into the salt — dark filaments impregnating the silicate lattice, finding the geometry the cold would eventually lock. A structure beginning at the intersection of two materials that had been waiting for each other.
 
@@ -204,9 +204,13 @@ She sat down in Elsa's chair and did not move for a long time.
 
 ---
 
-The cell was fully formed by day three — the lattice complete, the exterior structure set during the second night phase when the rotation carried the preparation room away from the sun and the temperature dropped to near absolute zero. No industrial containment. No liquid nitrogen. The asteroid's own cold. The cold the Dark X had always known.
+By the second morning the jar held crystals. Black, faceted, heavier than they looked: Darker Matter, the thing Jill had been hauling across the belt for six years without ever seeing it born.
 
-She held the sealed jar on day four and felt it — a low resonance, below hearing. The sensation of something searching for a frequency just out of range.
+"That's the half Alpha can do," Tyler said. "Now the half they can't."
+
+She packed the crystals into the casing the way he showed her, sealed it, and drew it down to negative pressure. When the rotation carried the preparation room into the dark, she carried the cell out through the colony wall herself and set it on the rock. The cell was fully formed by day three — the lattice complete, the exterior structure set during the second night phase, in the asteroid's own cold. No industrial containment. No liquid nitrogen. The cold the Dark X had always known.
+
+She held the sealed cell on day four and felt it — a low resonance, below hearing. The sensation of something searching for a frequency just out of range.
 
 Syncing. It would do this for eleven days. She would feel it the whole time.
 
@@ -218,7 +222,7 @@ On the second day, a woman named Yun sat with her in the work bay while they ran
 
 "The two groups," Jill said. "The ones who were here before Tyler and the ones who came after."
 
-"Loyalists," Yun said. "Petra's people. They maintain what Elsa built — the science, the cells, the cycle." She set down the cable spool. "Elsa mapped all of it. Years of observation, no commercial pressure, just watching. The first cells took forty-five days — she had no liquid nitrogen, only the cold the asteroid itself provided. The deep cold of a rock that had not been near a star in an era anyone could calculate. The Dark X responded to that cold. Forty-five days for each cycle to complete, each one Elsa's alone, each one a full asteroid rotation of patience. Then she found that the extreme cold — the near-absolute-zero of the night phase, when the rotation carried the preparation room into the dark — cut the cycle to eleven days. The asteroid's own cold did what liquid nitrogen would do decades later in a laboratory."
+"Loyalists," Yun said. "Petra's people. They maintain what Elsa built — the science, the cells, the cycle." She picked up the cable spool. "Elsa mapped all of it. Years of observation, no commercial pressure, just watching. The sun side pulls, the dark side holds, and the seams do the rest. Her first cells took forty-five days to sync. Then she found that the night phase — near absolute zero, when the rotation carries the preparation room into the dark — cut the cycle to eleven. A round, she called it. Eleven days. She counted everything in rounds after that. Twenty-two rounds to a season, three seasons to what we still call a colony year. Sixty-six rounds." She set the spool down. "The asteroid's own cold did what liquid nitrogen would do decades later in a laboratory."
 
 "And now?" Jill said. "You told me the rock's been dry seventeen years."
 
@@ -234,17 +238,29 @@ On the second day, a woman named Yun sat with her in the work bay while they ran
 
 Jill thought about the cave. About what moved toward the sound of a woman declaring her purpose in the dark.
 
-"That first time, Petra told him he was wrong," Yun said. "He agreed she might be right. He let the cell go anyway. He didn't argue with the word sacrifice — he just disagreed about what was lost." A pause. "When the gold came back — twenty meters across — Petra did the math herself. She told him he was still wrong. She still means it."
+"That first time, Petra told him he was wrong," Yun said. "He agreed she might be right. He let the cell go anyway. He didn't argue with the word sacrifice — he just disagreed about what was lost." A pause. "When the gold came back — twenty-two meters across — Petra did the math herself. She told him he was still wrong. She still means it."
 
 "But the math is right."
 
-"The math has not missed once," Yun said.
+"The math has not missed once," Yun said. She worked for a while without talking. "It still wasn't enough for everybody. There were eleven of them when the first gold came in. Ten stayed."
+
+"Who left?"
+
+Yun was quiet for a while. "Charles Conrad. He was near seventy, older than Elsa. He built her magnets. Buried his wife in that first winter, and his youngest boy a month after. Then he watched Elsa carry the only cell they had down the east tunnel and let it go." She wound the cable tight. "The gold came back. It didn't matter to him. He said she'd bet his family on a feeling and won by accident. He left on the first supply hauler that came out for the gold. Went home to the one son who'd had the sense to stay on Earth, with a copy of everything he knew."
+
+"What did he know?"
+
+"Half of it," Yun said. "The half with the magnets and the salt. Elsa always took the jars out to the dark face herself. Nobody went with her. Not even him."
 
 In the carry case at Jill's hip, the cell searched for its frequency and found a little more of it each day.
 
 ---
 
-On day five Tyler brought her to where the sacrifice cells were racked at the far end of the preparation room — the four that had been running the longest, casings crusted with exterior crystal growth, valuable by any measure she had ever used to measure anything. He talked about giving and receiving and the difference between the two. She held her understanding at a distance she wasn't yet sure she wanted to close. She felt the resonance of her own cell searching at her hip and said nothing about it.
+On day five Tyler brought her to where the sacrifice cells were racked at the far end of the preparation room — the four that had been running the longest, casings crusted with exterior crystal growth, valuable by any measure she had ever used to measure anything. He talked about giving and receiving and the difference between the two.
+
+"There's only so much of it," he said. "The rock had a fixed amount, and when it's gone it's gone. Scarcity isn't a business plan out here; it's the weather." He touched the crusted casing of the oldest cell. "Leave one alone and it gets denser every round. Concentration. And every cell someone gives to the void makes the ones still here worth more. Petra calls that a flywheel. I call it the point."
+
+She held her understanding at a distance she wasn't yet sure she wanted to close. She felt the resonance of her own cell searching at her hip and said nothing about it.
 
 On day seven the Void-Walkers gathered at the east tunnel.
 
@@ -279,7 +295,7 @@ Jackpot. Quietly. The word for what it was.
 
 The room held the silence of people who have stopped arguing and are simply watching something be true. Petra was beside her — had arrived without Jill noticing.
 
-She was in her seventies — white hair cut close, the posture of someone who had made peace with exactly the amount of space she took up. She was one of the original eleven. Three hundred and sixty-nine people had set out with Elsa Klein. Eleven survived. Petra had been twenty-five when they launched. She remembered the number of the dead. She did not say it aloud.
+She was in her seventies — white hair cut close, the posture of someone who had made peace with exactly the amount of space she took up. She was one of the original eleven. Three hundred and sixty-nine people had set out with Elsa Klein. Eleven survived. Ten stayed. Petra had been twenty-five when they launched. She remembered the number of the dead. She did not say it aloud. She did not say the eleventh one's name either.
 
 "The first time," Petra said, "there were eleven of us."
 
@@ -289,7 +305,7 @@ She said it to the screen.
 
 The asteroid's mass and density resolved into numbers on the screen.
 
-"Eleven days later she was holding the monitor when the return appeared on the sensor. A gold asteroid — twenty meters across, solid gold, on the same vector she had calculated in her notebooks. She did the math before any of us understood what we were looking at. When she finished she set the monitor down on the rock and put her face in her hands." Petra was quiet for a moment. "Not crying. Just holding it. The way you hold something when it's finally over."
+"Eleven days later she was holding the monitor when the return appeared on the sensor. A gold asteroid — twenty-two meters across, solid gold, on the same vector she had calculated in her notebooks. She did the math before any of us understood what we were looking at. When she finished she set the monitor down on the rock and put her face in her hands." Petra was quiet for a moment. "Not crying. Just holding it. The way you hold something when it's finally over."
 
 "What did she do with it?"
 
@@ -327,7 +343,7 @@ She picked it up with both hands. She turned it slowly, under the light, reading
 
 Jill looked at the crystal formation. It was large — larger than anything she had seen described in the literature, larger than the deposits Tyler had shown her on the colony's long-sealed Jackpot cells.
 
-Petra nodded. "Three hundred and thirty-three times the crystal mass that was used to assemble the cell. That's the standard Jackpot yield — what Alpha documents in their batch logs, what the Collective tracks in their own records." She paused. "This is not the standard yield."
+Petra nodded. "Three hundred and thirty-three times the crystal mass that was used to assemble the cell. Three hundred and thirty-three tokens out for every one that went in." She saw Jill's look. "That's what the runners call a measure of it now. A Darker Matter token. Dark X is the raw thing. Once it crystallizes, it's Darker Matter. One in seven hundred and seventy-seven cells does this. That's the standard Jackpot — what Alpha documents in their batch logs, what the Collective tracks in their own." She paused. "This is not the standard yield."
 
 Jill looked at her.
 

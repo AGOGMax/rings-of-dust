@@ -1,5 +1,7 @@
 ﻿RINGS OF DUST
 
+Season Two
+
 Chapter Ten
 
 Behind the Curtain
@@ -206,17 +208,13 @@ significant reverse-engineering to reproduce. He had assumed the secrecy meant
 complexity. He had assumed that walls of that height protected something
 proportionally valuable.
 
-What he found instead was a crystallization protocol that was competent,
-well-optimized, and entirely derivable from first principles by any team of
-moderately skilled researchers given six months and a reasonable equipment
-budget. The negative-pressure parameters were standard. The nitrogen cycling was
-efficient but not novel. The yield windows they were using — eleven days, always
+What he found instead was a crystallization protocol that was competent, well-optimized, and not theirs. Most of it was standard. The containment parameters were standard. The nitrogen cycling was efficient but not novel. The yield windows they were using — eleven days, always
 eleven days — were the obvious sweet spot for the extraction economics they had
 built their model around.
 
-There was no secret ingredient. There was no breakthrough. There was a standard
-process, executed with the precision that comes from doing something exactly
-this way ten thousand times in a row.
+But the salt-to-lithium ratio was carried out to a decimal nobody would ever reach by experiment, and the field timing pulsed on a thirty-one-hour cycle that matched nothing on Earth. It had not been derived. It had been copied — from someone who had watched it happen somewhere else. The oldest file in the folder was a scanned notebook page in a cramped hand, signed with two letters: C.C.
+
+Alpha hadn't invented the crystals. They had bought them. And whoever sold them had only known half. The rest was a borrowed process, executed with the precision that comes from doing something exactly this way ten thousand times in a row.
 
 Ray worked through this understanding methodically. It did not make him angry.
 He noted it as a data point. The data point was this:
@@ -317,7 +315,7 @@ never acted on.
 
 The apartment had become a place where the three of them talked at night, after
 Ray's shift, with the laundry gone quiet below. Red sat on the floor with her
-back to the couch. Squirrel ate something out of a tin.
+back to the couch. Squirrel ate something out of a tin. The Collective's ledger lay open on the floor between them, cell counts and batch numbers in three different inks. At the top, in the Collective's own hand, was the number they had been counting down from since the beginning: two million, two hundred twenty-two thousand, two hundred twenty-two. Their estimate of every token of Darker Matter there would ever be.
 
 "Thirty-three days, linked, and the inside yield goes to ten times," Ray said.
 "And then it just keeps going. Alpha stopped measuring. They never leave a cell

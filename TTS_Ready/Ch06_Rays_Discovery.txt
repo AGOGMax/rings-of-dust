@@ -10,9 +10,9 @@ The official designation was Dark Matter Stabilization. The actual designation, 
 
 The something was Dark X. It arrived at the facility in sealed magnetic containers, two kilograms at a time, from a processing site that wasn't on any map Ray had been shown. It was obsidian, and it was never quite still — it threw slow spikes and tendrils against the walls of its container and drew them back, iridescent when the light caught it moving. It behaved like no material he'd worked with — it responded to magnetic field variations the way iron shavings respond to a magnet, except the responses were unpredictable, and the field gradients required were precise to a degree that made the testing equipment protest.
 
-Alpha wanted it solid. Raw Dark X could not be stored, shipped, or burned — the plasma never stopped moving, and pushed too hard it went from volatile to catastrophic. The only way to make it usable was to convert it into Darker Matter crystals, and the conversion was brute and enormous. Industrial magnets the size of cars, calibrated to drag the plasma toward a packed bed of specific mineral salts. The whole reaction dropped into liquid nitrogen cold enough to accelerate the collapse. The magnets pulled the Dark X into the salt; the cold locked it down; the plasma gave up and crystallized — dense, dark, solid.
+Alpha wanted it solid. Raw Dark X could not be stored, shipped, or burned — the plasma never stopped moving, and pushed too hard it went from volatile to catastrophic. The only way to make it usable was to convert it into Darker Matter crystals, and the conversion was brute and enormous. Industrial magnets the size of cars, calibrated to drag the plasma into a packed bed of mineral salts, lithium and alkaline compounds and force it to fuse with them. The magnets held it there until the plasma gave up and crystallized — dense, dark, solid. Then the crystals were packed into a casing, and the casing went into liquid nitrogen cold enough to lock it all down.
 
-And it stayed solid for eleven days. After that, a converted crystal reverted — gave the lattice back and became raw Dark X again, plasma again, the thing that would not sit still. Eleven days was the window. You had that long to assemble the crystals into a FuelCell before the batch came undone and turned back into the problem you'd started with. Alpha had been trying for four years to widen the window. They never had.
+And it stayed solid for eleven days. After that, a converted crystal reverted — gave the lattice back and became raw Dark X again, plasma again, the thing that would not sit still. Eleven days was the window. You had that long to use the crystals before the batch came undone and turned back into the problem you'd started with. Alpha could pack them into a casing. Alpha could ship them, sell them and burn them. What Alpha could not do was make them give anything back. They had been trying for four years to widen the window. They never had. Nobody at Alpha talked about where the protocol had come from. The joke in the lab was that it had walked in off a freighter.
 
 Ray's job was the stabilization matrix. He ran the salts, the additives, the magnetic curing protocols. He ran them carefully, methodically, the way he'd been trained. He documented everything. He ate lunch at his desk. He was, as his supervisor noted in his last review, thorough.
 
@@ -95,12 +95,7 @@ to kill and couldn't.
 He hadn't realized how small his apartment had become until he looked up and the
 two people were standing in it.
 
-He had not heard a knock. He had not heard the door. Squirrel was just inside it,
-heavy and unhurried; Red was already further into the room, her gaze sweeping the
-space with a quiet intensity that made Ray's skin prickle. They were not the kind
-of people who fidgeted. They had come in without announcing it, and now they
-stopped and waited, and the quality of their waiting
-was very different from the waiting of civilians.
+He had not heard a knock. He had not heard the door. Red stood by the window with the curtain held an inch off the glass. Squirrel stood by the door, and Ray understood, without being told, that nobody was leaving through it until she said so. They didn't look at each other once, and they moved like one person. They had come in without announcing it, and now they waited, and the quality of their waiting was very different from the waiting of civilians.
 
 They didn't sit. They didn't move toward the couch half-covered in old blankets.
 Instead, they positioned themselves near the table — not threatening, exactly,

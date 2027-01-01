@@ -96,7 +96,7 @@ lands a period without leaning on it.
 | **Squirrel** | 15 | Sharper of the pair (Red is jokier). | Male, quiet, economical. |
 | **Sam** | 15 | Smart, irreverent, intuitive. | Female, late 20s, quick. Collective operative the whole time — nothing in the voice should tip it. |
 | **Gracie** | 15 | Warmer, sharper, sometimes wry, fully herself. Holographic. | Female, young-adult, present. NOT synthetic. |
-| **Yun** | 13 | Colony engineer. | Male, practical. |
+| **Yun** | 13 | Colony engineer. | Female, practical. Rhymes with June. |
 | **Dayo** | 17 | Analytical, minimal (Lore). | Attribution count from text: 17 lines — heavier than the Lore implies. |
 | **Loa** | 10 | Not in the Lore Bible voice notes. | 10 attributed lines in the main book; needs a brief. |
 | **Vance Black** | 11 | Federation officer, later a witness. | Male, 50s, formal. |

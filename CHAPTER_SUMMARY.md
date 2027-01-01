@@ -4,6 +4,8 @@
 
 ---
 
+# SEASON ONE (Ch 1–9)
+
 ## ACT 1 — Set the Stage (Ch 1–6)
 
 ### Ch01 — The Polaris
@@ -196,6 +198,8 @@ and believes the recipient will hear it. "She is probably wrong about that."
 
 ---
 
+# SEASON TWO (Ch 10–19)
+
 ### Ch10 — Behind the Curtain
 **File:** `TTS_Ready/Ch10_Behind_The_Curtain.txt`
 
@@ -364,6 +368,8 @@ holographic manifestation of a distributed intelligence." Relay call to Cole at
 Saturn.
 
 ---
+
+# SEASON THREE (Ch 20–28 and epilogues)
 
 ## ACT 4 — Crescendo (Ch 20–25)
 

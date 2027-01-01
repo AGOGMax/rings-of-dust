@@ -30,7 +30,7 @@ names; check each of these is present and set to the reading below. Use the
 | Fekete | `feKEET` (alias) | Owner 2026-09-27, replaces FehKEET. NOTE: dictionary actually held "FehKETE" before this edit, so the earlier "FehKEET" save never persisted. Part One paras "Count Istvan Fekete came…", "Fekete held the close…", "Sorokina's eyes…" re-rendered. |
 | Kessler | "KESS-ler" | Baroness. |
 | Croft | "kroft" | |
-| Yun | "yoon" | Colony. |
+| Yun | "yoon" | Colony. Rhymes with June (owner, 2027-01-01). A woman. |
 | Petra | "PET-ra" | |
 | Elsa Klein | "EL-sa kline" | |
 | Squirrel | normal | Callsign. |

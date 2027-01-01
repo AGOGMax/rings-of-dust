@@ -34,8 +34,10 @@ def split_title(name, paras):
         # THE FIRST SPARK / Part One: ... / Iceland, 1938
         return f"The First Spark — {paras[0]}", None, paras[1:]
     if name.split("_", 1)[1].startswith("Ch"):
+        season = f"{paras[0]} — " if paras[0].startswith("Season ") else ""
+        if season: paras = paras[1:]
         # Chapter One / The Polaris
-        return f"{paras[0]}: {paras[1]}", None, paras[2:]
+        return f"{season}{paras[0]}: {paras[1]}", None, paras[2:]
     m = re.match(r"EPILOGUE (I+)", paras[0])
     if m:
         n = m.group(1)
