@@ -387,7 +387,7 @@ Physical: Big — height and girth. Federation fatigues that "accentuate massive
 Voice: Constant teasing. "Coley Coley no-bowley." His humor papers over deep loyalty. Ride-or-die for Cole.
 Under pressure: Ricardo gets more relaxed when the stakes go up. High-adrenaline, high-stakes environments are where he is most himself — the voice gets easier, the hands get steadier, the jokes get better. He does not perform calm. He actually has it. This is why Cole trusts him in the worst rooms.
 The bowling obsession: Ricardo loves bowling the way some people take up bird watching. He reads about it, studies tournament footage, cites lane conditions and ball physics, drops bowling into analogies whether anyone asked or not. It is not a bit. It is one of the most genuine things about him. "Coley Coley no-bowley" is not a joke — it is a philosophical position he has held for years. Any bowling alley is a kind of church.
-Backstory: Years of shuttling supplies for the Federation. "Brother" to Cole through service. The bond is real and was built in situations neither of them describes.
+Backstory: Years of shuttling supplies for the Federation. "Brother" to Cole through service. They go back fifteen years, so he has known Emily, Cole's older sister, nearly as long (owner, 2027-01-01). In the five years after the Polaris he never came to the cabin; he only phoned. The "space divorce" joke was a phone call, two winters before the book, three years into the cabin. The bond is real and was built in situations neither of them describes.
 Sharon: Sharon was like a sister to Ricardo. After she dies, the humor does not stop. Sometimes it costs something that shows. The moments when he reaches for the joke anyway are the ones that matter.
 Romance: Sam Drummond. They meet on the Golden Dawn. He proposes to her at the bowling alley at the end of the book.
 The Big Lebowski: Ricardo's favorite movie. He has seen it more times than he can count and considers it a philosophical text. References surface throughout the book — in the way he frames a situation, the comparisons he reaches for, the lines he drops into conversation whether anyone recognizes them or not. The Dude is not a joke to Ricardo. The Dude abides.
@@ -837,7 +837,7 @@ The_First_Spark_Part3.txt — Part 3 — Klaus in America: Opens with the Interl
 
 Three Seasons (owner, 2027-01-01)
 
-The book is three seasons, like the game. Season One: Ch1-9, four threads that look unrelated. Season Two: Ch10-19, the threads brush past each other and the reader sees it before the characters do. Season Three: Ch20-28 and the epilogues, everything lands on the same moment.
+The book is three seasons, like the game. Eleven chapters each. Season One: Ch1-11, four threads that look unrelated. Season Two: Ch12-22, the threads brush past each other and the reader sees it before the characters do. Season Three: Ch23-33 (the last three are the epilogues), everything lands on the same moment.
 
 The Process (owner, 2027-01-01) - one process, used everywhere
 
