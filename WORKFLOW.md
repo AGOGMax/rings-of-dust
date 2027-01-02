@@ -62,8 +62,8 @@ Read the entire chapter from start to finish — not a keyword search, a full re
 
 **3. LORE BIBLE COMPLIANCE**
 - Check all technical mechanics: void sacrifice (no push — carry cells down the east tunnel until gravity lets go of them, then release), DarkX awareness/behavior, Rapture date (November 22, 2033), ring plane sealing, FuelCell cycle terminology (11-day standard cycle; charge grades counted in cycles — 3 cycles = 10× interior, 21 cycles = 150×, 57 cycles = 2,000×; exterior cycling runs from the first cycle, never gated on a threshold)
-- Check all rank/patch details: correct symbol per tier, always hidden under clothing, bronze/silver/gold metal rule, Sam has wrench patch until Ep_III
-- Check the Von Grutzen / Verguld bloodline connection: The name FIRST appears in Ch16 — Petra reads from the founder's records; the founder's name at the top and bottom of the page is Von Grutzen; Jill goes still; Petra folds the paper without comment. Ch22 (The Pull) is a SECOND moment where the name surfaces again in a different context — do not treat Ch22 as the first reveal. Tyler never names it in either chapter.
+- Check all rank/patch details: correct symbol per tier, always hidden under clothing, bronze/silver/gold metal rule, Sam has wrench patch until Ch33
+- Check the Von Grutzen / Verguld bloodline connection: The name FIRST appears in Ch18 — Petra reads from the founder's records; the founder's name at the top and bottom of the page is Von Grutzen; Jill goes still; Petra folds the paper without comment. Ch19 (The Pull) is a SECOND moment where the name surfaces again in a different context — do not treat Ch19 as the first reveal. Tyler never names it in either chapter.
 - Check the power hierarchy framing where relevant: Marcus → Alpha Corp → Federation → Populace
 
 **4. CHARACTER NAMING**
@@ -84,7 +84,7 @@ Read the entire chapter from start to finish — not a keyword search, a full re
 **7. DATES AND TIMELINE**
 - Any dates mentioned — do they match the canonical timeline? (Story present = early 2030s, Golden Dawn mission = 2033, Rapture = November 22, 2033)
 - Does the chapter's internal timeline (days passing, events in sequence) hold together?
-- Jill's colony timeline: arrival → 15-day first stay → departs → Day 23 she returns (Ch22)
+- Jill's colony timeline: arrival → 15-day first stay → departs → Day 23 she returns (Ch19)
 
 **8. PROSE INTEGRITY**
 - Any unfinished sentences, mid-scene cuts, or passages that trail off without resolution?
@@ -104,16 +104,16 @@ If the chapter is clean on a given item, write **[CLEAN]** next to it. Don't ski
 
 Structural gaps flagged for attention. Verify whether each has been addressed in current TTS_Ready files before acting — some may have been resolved in recent passes.
 
-1. **Emily disappears Ch05–Ch11** — no Emily POV between the highway ambush and Pier Nine. Needs at least one interstitial beat showing her grief and rage building before she resurfaces at Ch12 (Pier Nine).
+1. **Emily disappears Ch08–Ch10** — no Emily POV between the highway ambush and Pier Nine. Needs at least one interstitial beat showing her grief and rage building before she resurfaces at Ch14 (Pier Nine).
 
-2. **Cole's grief has no oxygen Ch08–Ch17** — gap between learning Sharon is dead (Ch08, Proximity) and the reckoning (Ch17, The Locked Bay). Needs a beat between the wound and the acknowledgment.
+2. **Cole's grief has no oxygen Ch10–Ch20** — gap between learning Sharon is dead (Ch10, Proximity) and the reckoning (Ch20, The Locked Bay). Needs a beat between the wound and the acknowledgment.
 
-3. **Conrad's graphite mark needs a callback** — mark transfers in Ch02 (Las Vegas). Pays off in Ch19 (The Secret Site). 17 chapters with no mention in between. Suggested: Emily notices it at the motel, in the car, or at the pier before the payoff.
+3. **Conrad's graphite mark needs a callback** — mark transfers in Ch02 (Las Vegas). Pays off in Ch22 (The Black Site). 19 chapters with no mention in between. Suggested: Emily notices it at the motel, in the car, or at the pier before the payoff.
 
 4. **The Rapture needs to be seeded as a ticking clock** — Saturn's closing window (Nov 22, 2033) is a plot constraint but may not be established as such before it becomes relevant. Needs at least one early chapter reference.
 
 5. **Sam needs one POV window** — set up as the most perceptive person on the Golden Dawn but has no perspective scene of her own.
 
-6. **DeMint reading fabricated comms** — the fabricated message needs to land on-page before Ch11 (DeMint) so his reaction reads as payoff, not introduction.
+6. **DeMint reading fabricated comms** — the fabricated message needs to land on-page before Ch13 (DeMint) so his reaction reads as payoff, not introduction.
 
-7. **Greenbaum's setup in Ch02 needs weight** — his humiliation in the Las Vegas elevator needs enough presence that his return in Ch05 (Launch and the Ambush) reads as a pre-established threat, not a stranger with a gun.
+7. **Greenbaum's setup in Ch02 needs weight** — his humiliation in the Las Vegas elevator needs enough presence that his return in Ch07 (The Ambush) reads as a pre-established threat, not a stranger with a gun.

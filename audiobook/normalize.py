@@ -16,7 +16,6 @@ OUT.mkdir(parents=True, exist_ok=True)
 ORDER = (
     ["The_First_Spark_Part1.txt", "The_First_Spark_Part2.txt", "The_First_Spark_Part3.txt"]
     + sorted(p.name for p in SRC.glob("Ch*.txt"))
-    + ["Ep_I_Dubai.txt", "Ep_II_Nevada.txt", "Ep_III_Sequoia.txt"]
 )
 DROP = re.compile(r"^(RINGS OF DUST|THE FIRST SPARK|A Rings of Dust Prequel|Chapters \d+[–-]\d+|\[ Source:.*\])$")
 

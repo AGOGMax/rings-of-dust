@@ -86,7 +86,7 @@ lands a period without leaning on it.
 |---|---|---|---|
 | **Cole Nova** ("Jackpot") | 89 | Stoic, dry, self-deprecating. Wraps grief in jokes. | 40s, low, unhurried. Never raises it. |
 | **Emily Nova** | 49 | Quiet but witty. Humor as self-defense. | 30s, controlled, no vocal fry. |
-| **Sharon Teez** | 35 | Sharp, flirty, fearless. Wraps care in barbs. | 30s–40s, warm rasp, fast. After Ch21 she is part machine — same voice, do NOT robotize. |
+| **Sharon Teez** | 35 | Sharp, flirty, fearless. Wraps care in barbs. | 30s–40s, warm rasp, fast. After Ch24 she is part machine — same voice, do NOT robotize. |
 | **Ray** (Max Vision / Mikov Forsinko) | 33 | Scientist's precision papering over panic. | 40s, precise, slightly nasal is fine. |
 | **Heavy / Ricardo Corazon** | 30 | Constant teasing ("Coley Coley no-bowley"). Ride-or-die. | **Owner brief 2026-09-24:** HEAVY register — deep bass-baritone, chest resonance, the size of the man audible. Delivery is SMART-ASS: dry, cocky, a little smug, jabs land easy (Reynolds-style). Weight under the snark; never a light comedic voice. Latino-American, light SoCal edge. Most relaxed when stakes are highest. |
 | **Rachel Vayes** | 23 | Polished, controlled, flashes of warmth she doesn't mean to show. | 50s, composed, low. The Grand Admiral — never hurried. |
@@ -111,7 +111,7 @@ lands a period without leaning on it.
 | **Tyler Durden** (Colony) | Male, 50s, slow, sincere. Grief that has burned through everything flammable. |
 | **Taylor Glenn** | Male, 50s, careful deadpan. Precise. |
 | **Red** | Female, brisk, jokier than Squirrel. |
-| **iRIS** | Clinical, cold, half-second latency. This is the ONLY voice that should sound synthetic. Becomes Gracie in Ch21 — separate character entry, separate voice. |
+| **iRIS** | Clinical, cold, half-second latency. This is the ONLY voice that should sound synthetic. Becomes Gracie in Ch24 — separate character entry, separate voice. |
 | **Vince** | Male, 40s, kind, steady. |
 | **Dr. Bruce Hexo** | Male, 50s, tired, exact. |
 | **Chancellor DeMint** | Military authority. Grips hands like a vise. Male, 60s. |

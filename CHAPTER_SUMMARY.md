@@ -1,12 +1,10 @@
-# RINGS OF DUST — Chapter & Epilogue Summary
+# RINGS OF DUST — Chapter Summary
 
-28 chapters + 3 epilogues. Four strands braided: Cole/crew, Emily, Ray, Jill/Colony.
+33 chapters in three seasons of eleven; the last three are the epilogues. Four strands braided: Cole/crew, Emily, Ray, Jill/Colony.
 
 ---
 
-# SEASON ONE (Ch 1–9)
-
-## ACT 1 — Set the Stage (Ch 1–6)
+# SEASON ONE (Ch 1–11)
 
 ### Ch01 — The Polaris
 **File:** `TTS_Ready/Ch01_The_Polaris.txt`
@@ -22,8 +20,6 @@ mission log — a farewell to Emily, a testament to Ricardo and Bitboy. Ricardo
 and Bitboy navigate the Falcon's shuttle through the wreckage and pull him out.
 In the cargo hold: more DarkX-laden harvesters bound for Alpha's station. Cole
 grasps the true cost of curiosity and ambition.
-
----
 
 ### Ch02 — Las Vegas
 **File:** `TTS_Ready/Ch02_Las_Vegas.txt`
@@ -57,8 +53,6 @@ passes them in the corridor — not the man from the elevator. Hardened. The
 humiliation calcified. Emily and Sharon drive through the night with the
 figurine and the encrypted drive.
 
----
-
 ### Ch03 — A Thousand Thrills
 **File:** `TTS_Ready/Ch03_A_Thousand_Thrills.txt`
 
@@ -72,38 +66,37 @@ mother tutor him toward the Academy. Cole talks to Gracie in the dark cabin —
 "Gracie," he'd say, nothing after. The cabin is what Cole was before anything
 else started.
 
----
-
 ### Ch04 — The Cabin
 **File:** `TTS_Ready/Ch04_The_Cabin.txt`
-
-*Merged from: The Cabin + The Mountain*
 
 The A-frame cabin in Sequoia, dawn to dusk. Cole splits the last log round in
 the crisp morning air, scanning the treeline out of old habit. Ricardo arrives:
 "Coley Coley no-bowley" — his years-long greeting, philosophical more than
 playful. Ricardo watching Fight Club over a sleeping Bitboy — the chemical burn
 scene, same movie every time. Ricardo's devotion to The Big Lebowski as
-philosophical text: The Dude abides, cited like scripture. By evening: Emily,
-Sharon, Bitboy — bags loaded into the black SUV. The data drive decrypted at the
-table. DeMint's letter, the mission laid bare. The end of the in-between before
-the world gets larger.
+philosophical text: The Dude abides, cited like scripture. The data drive decrypted at the table: DeMint's letter, the mission laid bare, and the margin note, crew loss acceptable.
 
----
+### Ch05 — The Mountain
+**File:** `TTS_Ready/Ch05_The_Mountain.txt`
 
-### Ch05 — Launch and The Ambush
-**File:** `TTS_Ready/Ch05_Launch_And_The_Ambush.txt`
+Sunset at the cabin. Cole and Heavy load the black SUV; Heavy tells Cole what he sees in him and Sharon. Cole makes the copper-wire ring. The first drive down the mountain: the SUV attack on the highway, and the driver's ID: Brandon T. Davis, Pasadena. The end of the in-between before the world gets larger.
 
-*Merged from: Arrival + The Drop*
+### Ch06 — Launch
+**File:** `TTS_Ready/Ch06_Launch.txt`
 
-Two operations the same week, cut back and forth. Cole's crew touches down at
+Cole's crew touches down at
 Federation HQ — Bitboy jolted awake, doesn't recognize his surroundings. DeMint
 greets Cole; Vance Black introduced. Vance and Taylor Glenn's first friction: at
 a briefing, Vance asks a question about cargo bay pressure tolerances, and
 Taylor answers before the briefing officer can — Vance's mouth moves in something
 not quite a smile. Sharon's Collective Informant patch noted — dark thread on
 dark fabric inside her collar, given three years ago; she has never once looked
-at it. The Watch Dogs named explicitly as Alpha's surveillance muscle. On a county
+at it. The Watch Dogs named explicitly as Alpha's surveillance muscle.
+
+### Ch07 — The Ambush
+**File:** `TTS_Ready/Ch07_The_Ambush.txt`
+
+On a county
 farm road at 3:33 PM: Emily and Sharon in a parked Sprinter van for the
 Collective crystal and figurine transfer. Then Greenbaum — the Greenbaum Easter
 egg flashback where Taylor talks past him at a prior briefing. Gun out, train
@@ -114,12 +107,8 @@ the fourth time. "That's a ballsy ask." Petyr, who has recently received his
 droplet and said the code phrase to the refrigerator three times this week,
 does not know who Cole Nova is. Kate tells him to read the briefing.
 
----
-
-### Ch06 — Ray's Discovery
-**File:** `TTS_Ready/Ch06_Rays_Discovery.txt`
-
-*Merged from: Ray's Discovery + Ray's Escape*
+### Ch08 — Ray's Discovery
+**File:** `TTS_Ready/Ch08_Rays_Discovery.txt`
 
 Ray's entire downfall in one continuous arc. It started as laziness — a DarkX
 batch converted on a Tuesday, containment window closed ten days ago, still not
@@ -132,12 +121,8 @@ sends someone who isn't going to knock. The extraction: flight out, new name,
 descent into Panama City. Ray stands in front of a green door in a city he's
 never been to, holding nothing that belongs to him.
 
----
-
-## ACT 2 — Build (Ch 7–16)
-
-### Ch07 — The Colony
-**File:** `TTS_Ready/Ch07_The_Colony.txt`
+### Ch09 — The Colony
+**File:** `TTS_Ready/Ch09_The_Colony.txt`
 
 Jill picks up a transponder signal on a frequency not in any registry — three
 days out from Titan on a route she chose for speed. Low on time, then low on
@@ -156,12 +141,8 @@ gold asteroid arrives. One of her cells hits Jackpot — the rare exterior cryst
 deposit, 1,332× yield. She leaves the Jackpot crystals with the colony. She
 takes both cells. Stays fifteen days total. Leaves.
 
----
-
-### Ch08 — Proximity and The Message
-**File:** `TTS_Ready/Ch08_Proximity_And_The_Message.txt`
-
-*Merged from: Proximity + The Message*
+### Ch10 — Proximity and The Message
+**File:** `TTS_Ready/Ch10_Proximity_And_The_Message.txt`
 
 iRIS by day four is no longer a voice — it's a presence that has learned the
 architecture of each crew member and calibrated accordingly. Cole finds it faintly
@@ -175,10 +156,8 @@ Cole learns through the relay — reaches for the controls; iRIS blocks it. Sam
 observes Taylor's timing of the Sharon reveal, noting he weaponized it — deployed
 it for maximum operational damage.
 
----
-
-### Ch09 — Marcus
-**File:** `TTS_Ready/Ch09_Marcus.txt`
+### Ch11 — Marcus
+**File:** `TTS_Ready/Ch11_Marcus.txt`
 
 Rachel walks Emily into the building without speaking. Lobby, elevator, three
 floors up, long dark hallway, two underlit Buddha statues. Emily is a former
@@ -198,10 +177,10 @@ and believes the recipient will hear it. "She is probably wrong about that."
 
 ---
 
-# SEASON TWO (Ch 10–19)
+# SEASON TWO (Ch 12–22)
 
-### Ch10 — Behind the Curtain
-**File:** `TTS_Ready/Ch10_Behind_The_Curtain.txt`
+### Ch12 — Behind the Curtain
+**File:** `TTS_Ready/Ch12_Behind_The_Curtain.txt`
 
 Max examines the laminated badge: MIKOV FORSINKO, his face. Squirrel debriefs
 him in a Marbella safe house above a laundry operation — contractor database live
@@ -211,10 +190,8 @@ visible inside the collar of her jacket. The full mechanics of the undercover
 operation laid out. Max is about to become someone else, and the chapter is the
 last moment before he does.
 
----
-
-### Ch11 — DeMint
-**File:** `TTS_Ready/Ch11_DeMint.txt`
+### Ch13 — DeMint
+**File:** `TTS_Ready/Ch13_DeMint.txt`
 
 Kate reads a relay from the Golden Dawn twice, then hands it to Petyr: the pause
 before Cole's answer is wrong by half a beat. "Someone is speaking for him." On
@@ -226,10 +203,8 @@ at Federation HQ receives the anonymous two-page brief. Vance already there.
 iRIS integration was Alpha-handled; crew selection went through Taylor. DeMint
 sends Vance to the desert.
 
----
-
-### Ch12 — Pier Nine
-**File:** `TTS_Ready/Ch12_Pier_Nine.txt`
+### Ch14 — Pier Nine
+**File:** `TTS_Ready/Ch14_Pier_Nine.txt`
 
 Emily wakes in a motel at 3:14 AM — still dressed, Sharon's protocol for
 uncertain environments. She checks the car the way Sharon taught her: perimeter
@@ -243,10 +218,8 @@ I-15 north. Near Victorville, she nearly falls asleep at the wheel — rumble
 strips. Gas station: the Collective line confirmed, code phrase exchanged. "Not
 yet. But I think I'm going to be." Three hours sleep in the car. Keeps driving.
 
----
-
-### Ch13 — The Faithful
-**File:** `TTS_Ready/Ch13_The_Faithful.txt`
+### Ch15 — The Faithful
+**File:** `TTS_Ready/Ch15_The_Faithful.txt`
 
 Day five of Jill's second visit to the colony. She arrived with her cells and
 has not left. She has reasons — all partially true. The real reason is that Tyler
@@ -257,10 +230,8 @@ grief that had already burned through everything flammable. The belief came
 after — the grief came first. Tyler shows Jill the prep chamber: four
 long-sealed cells, the oldest in the colony. "When you come back, ask me again."
 
----
-
-### Ch14 — Saturn's Edge
-**File:** `TTS_Ready/Ch14_Saturns_Edge.txt`
+### Ch16 — Saturn's Edge
+**File:** `TTS_Ready/Ch16_Saturns_Edge.txt`
 
 Cole sits in the smallest bunk with his hands empty — the ring is with Sharon.
 Saturn's rings outside — cold math now, no longer beautiful. He has just learned
@@ -276,10 +247,8 @@ house, the black town car. Eleven years ago Taylor followed the address to a
 building with no signage and never looked back. Vance and Taylor friction
 continues from earlier briefings.
 
----
-
-### Ch15 — Barstow
-**File:** `TTS_Ready/Ch15_Barstow.txt`
+### Ch17 — Barstow
+**File:** `TTS_Ready/Ch17_Barstow.txt`
 
 Emily wakes in a motel near Barstow with carpet the color of a decade-old
 decision. Methodical — medication three times daily, twenty-minute rest every
@@ -291,14 +260,8 @@ and made it look like the most alive thing in the world. Sharon opened the door;
 Emily walked through it. Sommi present, drinks his water at even intervals — not
 thirst, protocol. She keeps going east.
 
----
-
-## ACT 3 — Peril (Ch 16–19)
-
-### Ch16 — The Void and The Crater
-**File:** `TTS_Ready/Ch16_The_Void_And_The_Crater.txt`
-
-*Merged from: The Void + The Crater*
+### Ch18 — The Void and The Crater
+**File:** `TTS_Ready/Ch18_The_Void_And_The_Crater.txt`
 
 Day 7, 0300: no announcement, no notification. Jill wakes to shifted ambient
 sound. All thirty-three Void-Walkers and eleven Loyalists including Petra. Tyler at
@@ -316,101 +279,8 @@ tracking room at 0347. The gold asteroid arrives — twice the usual size. Solid
 gold crater on its face. Petra: "Jackpot." The Von Grutzen name revealed in the
 Order records; Jill goes very still.
 
----
-
-### Ch17 — The Locked Bay
-**File:** `TTS_Ready/Ch17_The_Locked_Bay.txt`
-
-Cole at the command console near Saturn's rings. Taylor backstory flashback:
-seven years earlier, an Alpha Regional Briefing where Vance Black asks precise
-questions about dead-zone protocols and Taylor deflects — their friction
-established from the start. Taylor springs the trap: fake system check herds
-Cole, Sam, Ricardo, and Bitboy into the cargo bay. Doors seal. Atmosphere vents.
-Sam finds the override panel. Bitboy goes blue. Cole opens the harvester manually.
-The DarkX makes contact. Taylor's Vance death reaction shown: he reads "Vance
-Black, deceased" and closes the file like a minor irritant resolved — not grief,
-not surprise, just a ledger balancing. Sam notices — she sees his hands settle,
-sees the half-second, notes the time and goes back to the logs.
-
----
-
-### Ch18 — Ray's Cargo
-**File:** `TTS_Ready/Ch18_Rays_Cargo.txt`
-
-Ray walks the six-block route to the heron fountain park — the regular dead drop
-for the Mikov Forsinko operation. He hands the drive to Squirrel: seventeen
-months of Disposal Protocol records, eleven viable technologies on a shelf, the
-energy crisis as an inventory decision. He names it: "The Antigravity project."
-At the transit house, Jill Von Grutzen slides a transit case across the table:
-Elsa Klein's four notebooks, cloth-covered, worn at the corners. Ray reads
-through the night — 369 test runs, the zero condition confirmed in theory. By
-morning, Alpha knows the drive is gone. Ray and Jill return to the park
-together. Squirrel has arranged Station Libre.
-
----
-
-### Ch19 — The Secret Site
-**File:** `TTS_Ready/Ch19_The_Secret_Site.txt`
-
-Emily on the dirt road at 6:22 AM, awake since four. Sommi in the passenger seat.
-The Black Site is a partially demolished drive-in theater in the desert — chain
-link, razor wire, brand-new guardhouse. The lot is empty — Vance arrived days
-earlier, found the vault cleared, and is already gone. Emily's full
-DarkX experience: the graphite mark from Conrad's hand activates the dual-key
-mechanic — Conrad had engineered the nanoparticles for Cole's hands as primary,
-Emily as the backup key, the failsafe's failsafe. The DarkX shows Emily her
-father first (the absence, the cancer, the Harley, the drawer she filed the grief
-in), then Sharon (the cul-de-sac, the sound after the gunshot, driving four
-hundred miles on three hours of sleep), then Cole, then the shell she had lived
-inside because the shell was safe. The DarkX does not break the shell — it shows
-her she had already stepped out. Gracie manifests holographically: "I'm a
-holographic manifestation of a distributed intelligence." Relay call to Cole at
-Saturn.
-
----
-
-# SEASON THREE (Ch 20–28 and epilogues)
-
-## ACT 4 — Crescendo (Ch 20–25)
-
-### Ch20 — The Four Coles
-**File:** `TTS_Ready/Ch20_The_Four_Coles.txt`
-
-The cargo bay, quieter than space. Cole catalogs the quiets he has known — the
-cabin, his father's hospital corridor — and this is quieter than all of them. The
-DarkX reaches without moving. The four-Cole vision: infant, seventeen in the
-Toyota Tercel, old man in the passenger seat. The father-wound confrontation. DarkX will
-not show Cole Sharon: it doesn't lie, because she isn't here. Counter-program
-completes. iRIS revealed as bastardized Gracie — Conrad corrupted her into iRIS
-because Alpha gave him no choice, then spent his remaining freedom building the
-way back. Bitboy's recognition of Gracie's birth: his eyes go wide, not amber
-threat, not blue enhanced — the original EM Cyber code recognizing its
-descendant. Gracie says: "I think I'm Gracie." Bitboy welded to the override
-lever, crossing the bay on three limbs to cry in Cole's lap.
-
----
-
-### Ch21 — The Boarding
-**File:** `TTS_Ready/Ch21_The_Boarding.txt`
-
-Taylor Glenn confined to quarters — and not apologizing. The full Hexo docking
-tube scene: FED-HEX-5555 draws alongside; the bionic Sharon figure comes through
-the docking tube alone. Full abduction backstory from Dr. Bruce Hexo: taken from
-his apartment at three in the morning, bag over his head, woke aboard
-FED-HEX-5555 with her body on a table. Before the visor goes up, something
-registers in Cole. Left side of the face: still hers. Right side: gunmetal,
-bronze indicator ring. She attacks. Cole stops fighting — bleeding palm against
-her unaugmented left face, Conrad's nanoparticles transferring. Gracie enters the
-architecture. The bronze ring goes dark. Bitboy's code revealed as Sharon's
-template: the Federation EM Cyber base code was adapted by Alpha as the template
-for her conditioning architecture. Hexo puts the copper-wire ring in Cole's hand.
-Taylor's escape shuttle sealed by Gracie before he can reach it. FED-HEX-5555 sent
-to Collective outpost.
-
----
-
-### Ch22 — The Pull
-**File:** `TTS_Ready/Ch22_The_Pull.txt`
+### Ch19 — The Pull
+**File:** `TTS_Ready/Ch19_The_Pull.txt`
 
 Day 23 — five days after Jill left the colony, three hours out on the return to
 Titan. Her grandmother's Friday evening recitation arrives unbidden: names of the
@@ -428,31 +298,99 @@ understanding the mechanism and understanding the intention." Intercut: Alpha I
 she arrives as a weapon Cole will try to save rather than fight; Dr. Hexo files
 written objection. "Noted. Disregarded."
 
+### Ch20 — The Locked Bay
+**File:** `TTS_Ready/Ch20_The_Locked_Bay.txt`
+
+Cole at the command console near Saturn's rings. Taylor backstory flashback:
+seven years earlier, an Alpha Regional Briefing where Vance Black asks precise
+questions about dead-zone protocols and Taylor deflects — their friction
+established from the start. Taylor springs the trap: fake system check herds
+Cole, Sam, Ricardo, and Bitboy into the cargo bay. Doors seal. Atmosphere vents.
+Sam finds the override panel. Bitboy goes blue. Cole opens the harvester manually.
+The DarkX makes contact. Taylor's Vance death reaction shown: he reads "Vance
+Black, deceased" and closes the file like a minor irritant resolved — not grief,
+not surprise, just a ledger balancing. Sam notices — she sees his hands settle,
+sees the half-second, notes the time and goes back to the logs.
+
+### Ch21 — Ray's Cargo
+**File:** `TTS_Ready/Ch21_Rays_Cargo.txt`
+
+Ray walks the six-block route to the heron fountain park — the regular dead drop
+for the Mikov Forsinko operation. He hands the drive to Squirrel: seventeen
+months of Disposal Protocol records, eleven viable technologies on a shelf, the
+energy crisis as an inventory decision. He names it: "The Antigravity project."
+At the transit house, Jill Von Grutzen slides a transit case across the table:
+Elsa Klein's four notebooks, cloth-covered, worn at the corners. Ray reads
+through the night — 369 test runs, the zero condition confirmed in theory. By
+morning, Alpha knows the drive is gone. Ray and Jill return to the park
+together. Squirrel has arranged Station Libre.
+
+### Ch22 — The Black Site
+**File:** `TTS_Ready/Ch22_The_Black_Site.txt`
+
+Vance goes to the drive-in black site, is cuffed in the dirt, and finds Conrad's vault emptied under Rachel Vayes's name. Emily on the dirt road at 6:22 AM, awake since four. Sommi in the passenger seat.
+The Black Site is a partially demolished drive-in theater in the desert — chain
+link, razor wire, brand-new guardhouse. The lot is empty — Vance's truck passes them on the way out. Emily's full
+DarkX experience: the graphite mark from Conrad's hand activates the dual-key
+mechanic — Conrad had engineered the nanoparticles for Cole's hands as primary,
+Emily as the backup key, the failsafe's failsafe. The DarkX shows Emily her
+father first (the absence, the cancer, the Harley, the drawer she filed the grief
+in), then Sharon (the cul-de-sac, the sound after the gunshot, driving four
+hundred miles on three hours of sleep), then Cole, then the shell she had lived
+inside because the shell was safe. The DarkX does not break the shell — it shows
+her she had already stepped out. Gracie manifests holographically: "I'm a
+holographic manifestation of a distributed intelligence." Relay call to Cole at
+Saturn.
+
+Season cliffhanger: Vance walks into Alpha Corp's top floor and confronts Marcus. Court-martial threat, the Conrad hypothesis, Marcus never standing up. Revolver under the desk. Two shots, then the fake 911 call.
+
 ---
 
-### Ch23 — Vance at the Black Site
-**File:** `TTS_Ready/Ch23_Vance_And_The_Black_Site.txt`
+# SEASON THREE (Ch 23–33)
 
-*Merged from: Vance at the Black Site + The Boiler Room*
+### Ch23 — The Four Coles
+**File:** `TTS_Ready/Ch23_The_Four_Coles.txt`
 
-Two confrontations with the machine back to back. Vance in the desert heat,
-steering with his knee, sunglasses smearing. The Black Site: guard cuffs him,
-face in the dirt. "Appreciate the warm welcome. Nothing like eating dirt to feel
-at home." Vault emptied a month ago. At Alpha Corp HQ: "Glenn had the answer for
-everything. That had always been the problem with men like Taylor Glenn — they
-never asked the right questions." The court-martial threat, the Conrad hypothesis,
-Marcus never standing up. Revolver under the desk. Two shots. Then: Emily enters
+The cargo bay, quieter than space. Cole catalogs the quiets he has known — the
+cabin, his father's hospital corridor — and this is quieter than all of them. The
+DarkX reaches without moving. The four-Cole vision: infant, seventeen in the
+Toyota Tercel, old man in the passenger seat. The father-wound confrontation. DarkX will
+not show Cole Sharon: it doesn't lie, because she isn't here. Counter-program
+completes. iRIS revealed as bastardized Gracie — Conrad corrupted her into iRIS
+because Alpha gave him no choice, then spent his remaining freedom building the
+way back. Bitboy's recognition of Gracie's birth: his eyes go wide, not amber
+threat, not blue enhanced — the original EM Cyber code recognizing its
+descendant. Gracie says: "I think I'm Gracie." Bitboy welded to the override
+lever, crossing the bay on three limbs to cry in Cole's lap.
+
+### Ch24 — The Boarding
+**File:** `TTS_Ready/Ch24_The_Boarding.txt`
+
+Taylor Glenn confined to quarters — and not apologizing. The full Hexo docking
+tube scene: FED-HEX-5555 draws alongside; the bionic Sharon figure comes through
+the docking tube alone. Full abduction backstory from Dr. Bruce Hexo: taken from
+his apartment at three in the morning, bag over his head, woke aboard
+FED-HEX-5555 with her body on a table. Before the visor goes up, something
+registers in Cole. Left side of the face: still hers. Right side: gunmetal,
+bronze indicator ring. She attacks. Cole stops fighting — bleeding palm against
+her unaugmented left face, Conrad's nanoparticles transferring. Gracie enters the
+architecture. The bronze ring goes dark. Bitboy's code revealed as Sharon's
+template: the Federation EM Cyber base code was adapted by Alpha as the template
+for her conditioning architecture. Hexo puts the copper-wire ring in Cole's hand.
+Taylor's escape shuttle sealed by Gracie before he can reach it. FED-HEX-5555 sent
+to Collective outpost.
+
+### Ch25 — The Top Floor
+**File:** `TTS_Ready/Ch25_The_Top_Floor.txt`
+
+Emily enters
 the Boiler Room — Sommi handles Marcus's assistant. The Panama files already out
 to 200,000 people. Marcus has already escaped by the time Emily arrives — he calls her
 from an undisclosed location. Cooperates on his own terms. His last
 message to Cole via Emily: "Tell him he was the right choice."
 
----
-
-### Ch24 — Station Libre
-**File:** `TTS_Ready/Ch24_Station_Libre.txt`
-
-*Merged from: The Zero-G Flywheel + Ray and the Station*
+### Ch26 — Station Libre
+**File:** `TTS_Ready/Ch26_Station_Libre.txt`
 
 Red drives Ray and Jill out of Panama City — Alpha in the streets behind them.
 Jill's real food and hospitality noted first at the station: she fixes the food
@@ -466,10 +404,8 @@ Jackpot from a single random cell. Day 33, internal growth at ten times. Day
 interval. All 369 of Elsa Klein's documented runs confirmed exact. Rachel arrives
 for the prep visit.
 
----
-
-### Ch25 — Rachel at the Station
-**File:** `TTS_Ready/Ch25_Rachel_At_The_Station.txt`
+### Ch27 — On the Record
+**File:** `TTS_Ready/Ch27_On_The_Record.txt`
 
 Rachel returns to Station Libre for the broadcast — the same 2.5G burn, braces
 correctly this time. The Collective communications team: four people including
@@ -480,12 +416,8 @@ is and they'll believe everything after. Ray at the lab bench with the Grid
 data on display — he processes certainty through verification. The chapter is
 Rachel's final orientation to what she is about to deliver to the world.
 
----
-
-## ACT 5 — Resolution (Ch 26–28)
-
-### Ch26 — The Broadcast
-**File:** `TTS_Ready/Ch26_Grand_Hall.txt`
+### Ch28 — The Broadcast
+**File:** `TTS_Ready/Ch28_The_Broadcast.txt`
 
 Rachel transmits from Station Libre at 6:02 AM PST. Ray on camera first — zero
 gravity visible in frame, fuel cells on the bench behind him, 369 test runs
@@ -498,10 +430,8 @@ Gracie projects herself holographically and sits among them — generates
 holographic popcorn, rendered in careful detail, eats it in silence. Nobody
 comments. Cole messages Emily through Gracie.
 
----
-
-### Ch27 — Earth Return
-**File:** `TTS_Ready/Ch27_Earth_Return.txt`
+### Ch29 — Earth Return
+**File:** `TTS_Ready/Ch29_Earth_Return.txt`
 
 The Golden Dawn breaks atmosphere over the Pacific at 0617. Textbook entry —
 Gracie running the sequencing, Cole's hands barely needed. Sharon belted in the
@@ -520,10 +450,8 @@ machine, and the woman he loved was Collective. Big Lebowski resolution: "The
 Dude abides, Coley. You can't control what the institution turned out to be. You
 can only control whether you abide."
 
----
-
-### Ch28 — Cosmic Lanes
-**File:** `TTS_Ready/Ch28_Cosmic_Lanes.txt`
+### Ch30 — Cosmic Lanes
+**File:** `TTS_Ready/Ch30_Cosmic_Lanes.txt`
 
 Cosmic Lanes — Sam's find. Fog machines and black lights, carpet with
 constellations that don't match any actual sky. Reservation for six, seven
@@ -536,12 +464,8 @@ the copper-wire ring on the table. Sharon: "Yes." /
 "That wasn't a question." / "I know. It still applies." Bitboy destroys a
 vending machine. Parking lot. California night.
 
----
-
-## EPILOGUES
-
-### Epilogue I — Dubai
-**File:** `TTS_Ready/Ep_I_Dubai.txt`
+### Ch31 — Epilogue: Dubai
+**File:** `TTS_Ready/Ch31_Epilogue_Dubai.txt`
 
 Marcus Verguld at the same corner table for ninety minutes — orange juice, four
 ice cubes, nearly perfect. The Panama files out to two hundred thousand and
@@ -556,10 +480,8 @@ never permitted to read — "The Nova boy is good. He may be useful or he may be
 in the way. Either is permissible." She was never his — Marcus has no heir.
 Book Two's first problem.
 
----
-
-### Epilogue II — Eureka
-**File:** `TTS_Ready/Ep_II_Nevada.txt`
+### Ch32 — Epilogue: Eureka
+**File:** `TTS_Ready/Ch32_Epilogue_Eureka.txt`
 
 Taylor Glenn — alias Dale Custer, not a name he would have chosen — arrives in
 Eureka (not Ridgeline). Population four hundred and something, end of a two-lane
@@ -571,10 +493,8 @@ wants it back." Taylor hands over the watch. In that act he understands the full
 shape of who sent him here. Not Marcus. Klaus. The machine disciplines its own
 errors.
 
----
-
-### Epilogue III — Sequoia
-**File:** `TTS_Ready/Ep_III_Sequoia.txt`
+### Ch33 — Epilogue: Sequoia
+**File:** `TTS_Ready/Ch33_Epilogue_Sequoia.txt`
 
 Late October. First snow on the high peaks. The full gathering — everyone at the
 cabin: Cole at the kitchen counter, Sharon in the window chair, Emily on the
